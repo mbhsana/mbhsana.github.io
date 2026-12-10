@@ -8,11 +8,13 @@ title: "Projects & collaborations"
   Member of the scientific committee, since 2025.
 - **Machine learning for gut microbiome and inflammatory bowel diseases** — collaboration with the RISC laboratory
   (ENIT, Université de Tunis El Manar), since 2024: joint supervision of research master's projects, joint publications (ICIKS 2025),
-  and a joint PhD (cotutelle Dauphine–PSL / École Polytechnique de Tunisie, S. Sabbehi, 2025–).
+  and a PhD (S. Sabbehi, since 2026, École Polytechnique de Tunisie; cotutelle with Dauphine–PSL being established).
 - **Machine learning for marine ecological quality from environmental DNA** (since 2022) — started with a Dauphine–PSL doctoral contract
-  (PhD of H. Braikia, defended 2026, with M. Rukoz); preprint recommended by PCI Genomics; work and publications ongoing.
+  (PhD of H. Braikia, defended 2026, with M. Rukoz). Output so far: 1 journal article (TLDKS, to appear), 5 international conference papers, 1 workshop paper (ECAI 2025)
+  and 1 preprint recommended by PCI Genomics; work and publications ongoing.
 - **Scalable genetic programming for big data and community detection in biological networks** (since 2015) —
-  two joint PhDs (cotutelles) between Dauphine–PSL (LAMSADE) and Université de Tunis El Manar (LIPAH, A. Borgi), defended in 2019 and 2022; work and publications ongoing.
+  two joint PhDs (cotutelles) between Dauphine–PSL (LAMSADE) and Université de Tunis El Manar (LIPAH, A. Borgi), defended in 2019 and 2022. Output so far: 1 journal article, 1 book chapter, 12 international conference papers and 2 workshop papers;
+  work and publications ongoing.
 - **CIFRE PhD with AAAdata** (2024–2027) — European decarbonisation targets for the automotive sector;
   co-supervision with EconomiX (Université Paris Nanterre).
 

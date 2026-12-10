@@ -35,7 +35,7 @@ d'expérience dans l'enseignement supérieur, de la licence au doctorat.
 
 ::: {.keyfigures}
 <div><b>6</b>thèses co-encadrées (4 soutenues)</div>
-<div><b>41</b>publications avec comité de lecture (revues, chapitres, conférences internationales)</div>
+<div><b>43</b>publications avec comité de lecture (revues, chapitres, conférences internationales)</div>
 <div><b>1</b>ouvrage de référence (ISTE–Wiley, 2017)</div>
 <div><b>13</b>articles dans des conférences CORE A/B</div>
 <div><b>2</b>prix de meilleur article (ICIKS 2023, KES 2018)</div>
@@ -44,10 +44,12 @@ d'expérience dans l'enseignement supérieur, de la licence au doctorat.
 
 ## Actualités
 
+- **Novembre 2026** — Conférencière invitée au 2e Symposium Doctoral Francophone en Intelligence Artificielle (SDFIA 2026, ESIEA) : *Darwin dans la boucle — LLM et évolution : trente ans de co-évolution entre apprentissage et algorithmes évolutionnaires*.
 - **Octobre 2026** — Coordination de l'axe « L'IA comme levier de résilience écologique », [colloque international IEEE AIDIST 2026](https://forumtunisieneducation.org/programme-du-colloque-aidist-2026-intelligence-artificielle/), Gammarth, Tunisie, 29–31 octobre 2026 ; présidence de la séance 1.
+- **Juillet 2026** — Article sur l'évaluation de la qualité écologique par ADN environnemental accepté dans *Transactions on Large-Scale Data- and Knowledge-Centered Systems* (Springer LNCS, [numéro spécial sur l'IA centrée sur les données](https://link.springer.com/book/9783662743621)).
 - **Avril 2026** — Soutenance de thèse de Houria Braikia sur l'apprentissage multi-paradigmes pour la qualité écologique marine ([page de soutenance](https://dauphine.psl.eu/formations/doctorat/soutenances/soutenance/application-de-techniques-dapprentissage-automatique-multi-paradigmes-pour-predire-la-qualite-ecologique-des-environnements-marins-a-laide-de-donnees-dadn-environnemental)).
 - **2026** — Notre prépublication *Explainable AI for marine ecological quality prediction* ([hal-05046103](https://hal.science/hal-05046103)) est recommandée par [**Peer Community In Genomics**](https://genomics.peercommunityin.org).
-- **2025** — Début de la thèse de Soumaya Sabbehi sur le machine learning multimodal et les graphes de connaissances pour la maladie de Crohn (cotutelle Dauphine–PSL / École Polytechnique de Tunisie).
+- **Janvier 2026** — Début de la thèse de Soumaya Sabbehi sur le machine learning multimodal et les graphes de connaissances pour la maladie de Crohn (École Polytechnique de Tunisie ; cotutelle avec Dauphine–PSL en cours de mise en place).
 
 ## Contact
 

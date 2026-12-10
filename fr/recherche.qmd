@@ -19,7 +19,7 @@ adaptatif des données d'apprentissage, parallélisation avec Apache Spark, appr
 - Adaptive sampling for active learning with genetic programming — *Cognitive Systems Research*, 2021. [doi](https://doi.org/10.1016/j.cogsys.2020.08.008)
 - Algorithm vs processing manipulation to scale genetic programming to big data mining — Springer, 2023. [doi](https://doi.org/10.1007/978-981-19-3888-7_7)
 - Genetic programming over Spark for Higgs boson classification — BIS 2019. [doi](https://doi.org/10.1007/978-3-030-20485-3_23)
-- Code : [gp-spark](https://github.com/hhmida/gp-spark) (H. Hmida) ; [EVAS-GP](https://github.com/mbhsana/EVAS-GP) — échantillonnage actif guidé par la population pour la programmation génétique sur données très déséquilibrées.
+- Code : [gp-spark](https://github.com/hhmida/gp-spark) (H. Hmida).
 
 ### 2. Apprentissage automatique pour la biodiversité marine
 
@@ -27,7 +27,9 @@ Prédiction de la qualité écologique des milieux marins à partir de données 
 (métabarcoding) et de microbiome ; apprentissage supervisé, non supervisé et semi-supervisé sur graphes ;
 interprétabilité écologique des modèles.
 
+- A comprehensive preprocessing and feature engineering pipeline for ecological quality assessment in marine environments using eDNA metabarcoding and random forest — *Transactions on Large-Scale Data- and Knowledge-Centered Systems* (LNCS 16990, à paraître).
 - Explainable AI for marine ecological quality prediction — recommandé par [*PCI Genomics*](https://genomics.peercommunityin.org), 2026. [hal-05046103](https://hal.science/hal-05046103)
+- A unified framework for marine ecological quality prediction from DNA metabarcoding: supervised vs. unsupervised pathways — IEEE AIDIST 2026 (à paraître).
 - (AM)BI-LPA: label propagation on microbiome graphs for generalizable ecological quality assessment — atelier AISE d'ECAI 2025. [doi](https://doi.org/10.6084/m9.figshare.30339076)
 - Thèse de H. Braikia (2026) — [page de soutenance](https://dauphine.psl.eu/formations/doctorat/soutenances/soutenance/application-de-techniques-dapprentissage-automatique-multi-paradigmes-pour-predire-la-qualite-ecologique-des-environnements-marins-a-laide-de-donnees-dadn-environnemental).
 

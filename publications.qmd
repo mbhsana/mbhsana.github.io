@@ -21,6 +21,7 @@ See also [Google Scholar](https://scholar.google.com/citations?user=mVT5Lk0AAAAJ
 ## Journal articles and recommended preprint
 
 ::: {.pubs}
+- H. Braikia, **S. Ben Hamida**, M. Rukoz. A comprehensive preprocessing and feature engineering pipeline for ecological quality assessment in marine environments using eDNA metabarcoding and random forest. *Transactions on Large-Scale Data- and Knowledge-Centered Systems* LXII, Special Issue on Advances in Data-Centric Artificial Intelligence, LNCS 16990, Springer. Accepted July 2026, to appear. [volume](https://link.springer.com/book/9783662743621)
 - H. Braikia, **S. Ben Hamida**, M. Rukoz. Explainable AI for marine ecological quality prediction: integrating microbiome data, metadata, and diversity. Peer-reviewed preprint **recommended by [*Peer Community In Genomics*](https://genomics.peercommunityin.org)**, 2026. [hal-05046103](https://hal.science/hal-05046103)
 - **S. Ben Hamida**, H. Hmida, A. Borgi, M. Rukoz. Adaptive sampling for active learning with genetic programming. *Cognitive Systems Research*, 65:23–39, 2021. [doi](https://doi.org/10.1016/j.cogsys.2020.08.008)
 - **S. Ben Hamida**, W. Abdelmalek, F. Abid. Applying dynamic training-subset selection methods using genetic programming for forecasting implied volatility. *Computational Intelligence*, 32(3):369–390, 2016. [doi](https://doi.org/10.1111/coin.12057)

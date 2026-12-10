@@ -9,11 +9,13 @@ lang: fr
   Membre du comité scientifique, depuis 2025.
 - **Apprentissage automatique pour le microbiote intestinal et les MICI** — collaboration avec le laboratoire RISC
   (ENIT, Université de Tunis El Manar), depuis 2024 : co-encadrement de mémoires de recherche, publications communes (ICIKS 2025)
-  et thèse en cotutelle (Dauphine–PSL / École Polytechnique de Tunisie, S. Sabbehi, 2025–).
+  et thèse de S. Sabbehi (depuis 2026, École Polytechnique de Tunisie ; cotutelle avec Dauphine–PSL en cours de mise en place).
 - **Apprentissage automatique pour la qualité écologique marine à partir de l'ADN environnemental** (depuis 2022) — lancé avec un contrat doctoral
-  Dauphine–PSL (thèse de H. Braikia, soutenue en 2026, avec M. Rukoz) ; prépublication recommandée par PCI Genomics ; travaux et publications en cours.
+  Dauphine–PSL (thèse de H. Braikia, soutenue en 2026, avec M. Rukoz). Production à ce jour : 1 article de revue (TLDKS, à paraître), 5 communications internationales, 1 article d'atelier (ECAI 2025)
+  et 1 prépublication recommandée par PCI Genomics ; travaux et publications en cours.
 - **Programmation génétique à grande échelle et détection de communautés dans les réseaux biologiques** (depuis 2015) —
-  deux thèses en cotutelle entre Dauphine–PSL (LAMSADE) et l'Université de Tunis El Manar (LIPAH, A. Borgi), soutenues en 2019 et 2022 ; travaux et publications en cours.
+  deux thèses en cotutelle entre Dauphine–PSL (LAMSADE) et l'Université de Tunis El Manar (LIPAH, A. Borgi), soutenues en 2019 et 2022. Production à ce jour : 1 article de revue, 1 chapitre d'ouvrage, 12 communications internationales et 2 articles d'atelier ;
+  travaux et publications en cours.
 - **Thèse CIFRE avec AAAdata** (2024–2027) — objectifs européens de décarbonation du secteur automobile ;
   codirection avec EconomiX (Université Paris Nanterre).
 

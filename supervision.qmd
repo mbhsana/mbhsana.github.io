@@ -6,8 +6,8 @@ title: "Supervision"
 
 **Ongoing**
 
-- **Soumaya Sabbehi** (2025–) — *Hybrid multimodal machine learning and knowledge graph system for predicting and monitoring Crohn's disease.*
-  Joint PhD (cotutelle) between Université Paris Dauphine–PSL ([LAMSADE](https://www.lamsade.dauphine.fr)) and École Polytechnique de Tunisie (RISC laboratory);
+- **Soumaya Sabbehi** (2026–) — *Hybrid multimodal machine learning and knowledge graph system for predicting and monitoring Crohn's disease.*
+  PhD registered at École Polytechnique de Tunisie (RISC laboratory) in January 2026; joint supervision (cotutelle) with Université Paris Dauphine–PSL ([LAMSADE](https://www.lamsade.dauphine.fr)) being established (2026);
   co-supervised with Safya Belghith (ENIT, director of the RISC laboratory).
 - **Olivia Mu** (2024–) — *European decarbonisation targets for the automotive sector: which factors to reach them by 2050?*
   CIFRE PhD with AAAdata; co-supervised with Marc Baudry (EconomiX, Université Paris Nanterre).

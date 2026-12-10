@@ -7,8 +7,8 @@ lang: fr
 
 **En cours**
 
-- **Soumaya Sabbehi** (2025–) — *Système hybride de machine learning multimodal et graphes de connaissances pour la prédiction et le suivi de la maladie de Crohn.*
-  Cotutelle entre l'Université Paris Dauphine–PSL ([LAMSADE](https://www.lamsade.dauphine.fr)) et l'École Polytechnique de Tunisie (laboratoire RISC) ;
+- **Soumaya Sabbehi** (2026–) — *Système hybride de machine learning multimodal et graphes de connaissances pour la prédiction et le suivi de la maladie de Crohn.*
+  Inscrite en janvier 2026 à l'École Polytechnique de Tunisie (laboratoire RISC) ; cotutelle avec l'Université Paris Dauphine–PSL ([LAMSADE](https://www.lamsade.dauphine.fr)) en cours de mise en place (2026) ;
   codirection avec Safya Belghith (ENIT, directrice du laboratoire RISC).
 - **Olivia Mu** (2024–) — *Les objectifs européens de décarbonation du secteur automobile : quels facteurs pour les atteindre à l'horizon 2050 ?*
   Thèse CIFRE avec AAAdata ; codirection avec Marc Baudry (EconomiX, Université Paris Nanterre).

@@ -39,6 +39,7 @@ auprès de publics informaticiens et non informaticiens.
 
 ## Conférences invitées et tutoriels (sélection)
 
+- *Darwin dans la boucle — LLM et évolution : trente ans de co-évolution entre apprentissage et algorithmes évolutionnaires* — conférencière invitée, 2e Symposium Doctoral Francophone en Intelligence Artificielle (SDFIA 2026), ESIEA, 26 novembre 2026.
 - *Advanced Machine Learning: Ensemble, Active and Evolutionary Learning* — laboratoire RISC, ENIT, Tunis, 2023.
 - *Trends to Scale Machine Learning Algorithms for Big Data Analytics* — CUPS 2023, Tunis ; école thématique Microservices and Big Data Management, Nanterre, 2023.
 - *Genetic Programming as an Advanced Machine Learning Technique for Big Data Mining* — Nanterre, 2019.

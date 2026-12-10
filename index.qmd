@@ -32,7 +32,7 @@ of experience in higher education, from bachelor to doctoral level.
 
 ::: {.keyfigures}
 <div><b>6</b>PhD theses co-supervised (4 defended)</div>
-<div><b>41</b>peer-reviewed publications (journals, book chapters, international conferences)</div>
+<div><b>43</b>peer-reviewed publications (journals, book chapters, international conferences)</div>
 <div><b>1</b>reference book (ISTE–Wiley, 2017)</div>
 <div><b>13</b>papers in CORE A/B conferences</div>
 <div><b>2</b>best paper awards (ICIKS 2023, KES 2018)</div>
@@ -41,10 +41,12 @@ of experience in higher education, from bachelor to doctoral level.
 
 ## News
 
+- **November 2026** — Invited speaker at the 2nd French-speaking Doctoral Symposium on AI (SDFIA 2026, ESIEA): *Darwin in the loop — LLMs and evolution: thirty years of co-evolution between learning and evolutionary algorithms*.
 - **October 2026** — Coordination of the track *AI as a lever for ecological resilience*, [IEEE AIDIST 2026 international conference](https://forumtunisieneducation.org/programme-du-colloque-aidist-2026-intelligence-artificielle/), Gammarth, Tunisia, 29–31 October 2026; chair of session 1.
+- **July 2026** — Paper on eDNA-based ecological quality assessment accepted in *Transactions on Large-Scale Data- and Knowledge-Centered Systems* (Springer LNCS, [special issue on data-centric AI](https://link.springer.com/book/9783662743621)).
 - **April 2026** — Houria Braikia defended her PhD on multi-paradigm machine learning for marine ecological quality ([defence page](https://dauphine.psl.eu/formations/doctorat/soutenances/soutenance/application-de-techniques-dapprentissage-automatique-multi-paradigmes-pour-predire-la-qualite-ecologique-des-environnements-marins-a-laide-de-donnees-dadn-environnemental)).
 - **2026** — Our preprint *Explainable AI for marine ecological quality prediction* ([hal-05046103](https://hal.science/hal-05046103)) was recommended by [**Peer Community In Genomics**](https://genomics.peercommunityin.org).
-- **2025** — Start of the PhD of Soumaya Sabbehi on multimodal machine learning and knowledge graphs for Crohn's disease (cotutelle Dauphine–PSL / École Polytechnique de Tunisie).
+- **January 2026** — Start of the PhD of Soumaya Sabbehi on multimodal machine learning and knowledge graphs for Crohn's disease (École Polytechnique de Tunisie; cotutelle with Dauphine–PSL being established).
 
 ## Contact
 

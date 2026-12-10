@@ -38,6 +38,7 @@ Also: *Advanced Machine Learning II* (in English, ESILV, 2024–2025); *Advanced
 
 ## Invited talks and tutorials (selection)
 
+- *Darwin dans la boucle — LLM et évolution : trente ans de co-évolution entre apprentissage et algorithmes évolutionnaires* (Darwin in the loop — LLMs and evolution: thirty years of co-evolution between learning and evolutionary algorithms) — invited speaker, 2nd French-speaking Doctoral Symposium on Artificial Intelligence (SDFIA 2026), ESIEA, 26 November 2026.
 - *Advanced Machine Learning: Ensemble, Active and Evolutionary Learning* — RISC laboratory, ENIT, Tunis, 2023.
 - *Trends to Scale Machine Learning Algorithms for Big Data Analytics* — CUPS 2023 PhD Symposium, Tunis; Microservices and Big Data Management school, Nanterre, 2023.
 - *Genetic Programming as an Advanced Machine Learning Technique for Big Data Mining* — Nanterre, 2019.

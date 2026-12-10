@@ -2,6 +2,7 @@
 
 ### 2025–2026
 
+- H. Braikia, **S. Ben Hamida**, M. Rukoz. A unified framework for marine ecological quality prediction from DNA metabarcoding: supervised vs. unsupervised pathways. *IEEE AIDIST 2026*, Gammarth, Tunisia (to appear).
 - S. Sabbehi, W. Mefteh, **S. Ben Hamida**. Optimized preprocessing for IBD classification using microbiome data. *ICIKS 2025*, Springer LNBIP (to appear).
 - **S. Ben Hamida**, T. S. Abdoulaye, H. Braikia. An integrated framework for microbiome data analysis in marine biodiversity studies. *ICIKS 2025*, Springer LNBIP (to appear).
 - H. Braikia, **S. Ben Hamida**, M. Rukoz. Unsupervised machine learning for predicting marine ecological quality based on microbiome data. *KES-IDT 2025*, Springer, 2026. [doi](https://doi.org/10.1007/978-3-032-04186-9_14)
