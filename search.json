@@ -1,82 +1,5 @@
 [
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Full texts are available on HAL. See also Google Scholar and dblp.",
-    "crumbs": [
-      "EN",
-      "Publications"
-    ]
-  },
-  {
-    "objectID": "publications.html#habilitation-and-phd-thesis",
-    "href": "publications.html#habilitation-and-phd-thesis",
-    "title": "Publications",
-    "section": "Habilitation and PhD thesis",
-    "text": "Habilitation and PhD thesis\n\n\nS. Ben Hamida. Evolutionary Algorithms as Advanced Machine Learning Techniques — Applications and Scaling for Large Data Sets. Habilitation (HDR), Université Paris Dauphine–PSL, 2024. tel-05787780\nS. Ben Hamida. Algorithmes évolutionnaires : prise en compte des contraintes et application réelle. PhD thesis, École polytechnique, 2001. tel-03086421",
-    "crumbs": [
-      "EN",
-      "Publications"
-    ]
-  },
-  {
-    "objectID": "publications.html#book",
-    "href": "publications.html#book",
-    "title": "Publications",
-    "section": "Book",
-    "text": "Book\n\n\nA. Petrowski, S. Ben Hamida. Evolutionary Algorithms. Computer Engineering Series, Metaheuristics Set, vol. 9. ISTE–Wiley, 2017. ISBN 978-1-84821-804-8.",
-    "crumbs": [
-      "EN",
-      "Publications"
-    ]
-  },
-  {
-    "objectID": "publications.html#journal-articles-and-recommended-preprint",
-    "href": "publications.html#journal-articles-and-recommended-preprint",
-    "title": "Publications",
-    "section": "Journal articles and recommended preprint",
-    "text": "Journal articles and recommended preprint\n\n\nH. Braikia, S. Ben Hamida, M. Rukoz. A comprehensive preprocessing and feature engineering pipeline for ecological quality assessment in marine environments using eDNA metabarcoding and random forest. Transactions on Large-Scale Data- and Knowledge-Centered Systems LXII, Special Issue on Advances in Data-Centric Artificial Intelligence, LNCS 16990, Springer. Accepted July 2026, to appear. volume\nH. Braikia, S. Ben Hamida, M. Rukoz. Explainable AI for marine ecological quality prediction: integrating microbiome data, metadata, and diversity. Peer-reviewed preprint recommended by Peer Community In Genomics, 2026. hal-05046103\nS. Ben Hamida, H. Hmida, A. Borgi, M. Rukoz. Adaptive sampling for active learning with genetic programming. Cognitive Systems Research, 65:23–39, 2021. doi\nS. Ben Hamida, W. Abdelmalek, F. Abid. Applying dynamic training-subset selection methods using genetic programming for forecasting implied volatility. Computational Intelligence, 32(3):369–390, 2016. doi\nW. Abdelmalek, S. Ben Hamida, F. Abid. Selecting the best forecasting-implied volatility model using genetic programming. Journal of Applied Mathematics and Decision Sciences, 2009.\nS. Ben Hamida, R. Cont. Recovering volatility from option prices by evolutionary optimization. The Journal of Computational Finance, 8(4):43–76, 2005. doi",
-    "crumbs": [
-      "EN",
-      "Publications"
-    ]
-  },
-  {
-    "objectID": "publications.html#book-chapters",
-    "href": "publications.html#book-chapters",
-    "title": "Publications",
-    "section": "Book chapters",
-    "text": "Book chapters\n\n\nS. Ben Hamida, H. Hmida. Algorithm vs processing manipulation to scale genetic programming to big data mining. In Metaheuristics for Machine Learning, pp. 179–199. Springer, 2023. doi\nS. Ben Hamida. Extension of evolutionary algorithms to constrained optimization. In P. Siarry (ed.), Metaheuristics, pp. 329–356. Springer, 2016. doi\nA. Petrowski, S. Ben Hamida. Evolutionary algorithms. In P. Siarry (ed.), Metaheuristics, pp. 115–178. Springer, 2016. doi\nA. Petrowski, S. Ben Hamida. Les algorithmes évolutionnaires. In P. Siarry (dir.), Métaheuristiques, pp. 115–173. Eyrolles, 2014.\nS. Ben Hamida. Extensions des algorithmes évolutionnaires à l’optimisation sous contraintes. In P. Siarry (dir.), Métaheuristiques, pp. 313–336. Eyrolles, 2014.\nF. Abid, W. Abdelmalek, S. Ben Hamida. Dynamic hedging using generated genetic programming implied volatility models. In Genetic Programming — New Approaches and Successful Applications. InTech, 2012. doi",
-    "crumbs": [
-      "EN",
-      "Publications"
-    ]
-  },
-  {
-    "objectID": "publications.html#awards",
-    "href": "publications.html#awards",
-    "title": "Publications",
-    "section": "Awards",
-    "text": "Awards\n\nBest Paper Award, ICIKS 2023 — ACTIVE SMOTE for imbalanced medical data classification (with R. Sena).\nBest Student Paper Award, KES 2018 — Genetic algorithm for community detection in biological networks (with M. Ben M’Barek et al.).\nInstitut Europlace de Finance Prize — evolutionary calibration of option pricing models (with R. Cont).",
-    "crumbs": [
-      "EN",
-      "Publications"
-    ]
-  },
-  {
-    "objectID": "publications.html#conference-and-workshop-papers",
-    "href": "publications.html#conference-and-workshop-papers",
-    "title": "Publications",
-    "section": "Conference and workshop papers",
-    "text": "Conference and workshop papers\n\n\n2025–2026\n\nH. Braikia, S. Ben Hamida, M. Rukoz. A unified framework for marine ecological quality prediction from DNA metabarcoding: supervised vs. unsupervised pathways. IEEE AIDIST 2026, Gammarth, Tunisia (to appear).\nS. Sabbehi, W. Mefteh, S. Ben Hamida. Optimized preprocessing for IBD classification using microbiome data. ICIKS 2025, Springer LNBIP (to appear).\nS. Ben Hamida, T. S. Abdoulaye, H. Braikia. An integrated framework for microbiome data analysis in marine biodiversity studies. ICIKS 2025, Springer LNBIP (to appear).\nH. Braikia, S. Ben Hamida, M. Rukoz. Unsupervised machine learning for predicting marine ecological quality based on microbiome data. KES-IDT 2025, Springer, 2026. doi\nH. Braikia, S. Ben Hamida, M. Rukoz. (AM)BI-LPA: label propagation on microbiome graphs for generalizable ecological quality assessment. AISE workshop, ECAI 2025. doi\nH. Braikia, S. Ben Hamida, M. Rukoz. Efficient data preprocessing for ecological quality assessment in marine environments. ICAISE 2024, Springer LNNS, 2025. doi\n\n\n\n2023–2024\n\nH. Braikia, S. Ben Hamida, M. Rukoz. Random forest classifier for marine biodiversity analysis. ISCV 2024, IEEE. doi\nM. Ben M’Barek, S. Ben Hamida, A. Borgi, M. Rukoz. Evolutionary graph-clustering vs evolutionary cluster-detection approaches for community identification in PPI networks. ICIKS 2023, Springer LNBIP, 2024. doi\nR. Sena, S. Ben Hamida. ACTIVE SMOTE for imbalanced medical data classification. ICIKS 2023, Springer LNBIP, 2024. doi Best Paper Award\n\n\n\n2019–2021\n\nM. Ben M’Barek, S. Ben Hamida, A. Borgi, M. Rukoz. GA-PPI-Net approach vs analytical approaches for community detection in PPI networks. KES 2021, Procedia Computer Science. doi\nS. Ben Hamida, G. Benjelloun. Extending DEAP with active sampling for evolutionary supervised learning. ICSOFT 2021, SciTePress.\nS. Ben Hamida, G. Benjelloun, H. Hmida. Trends of evolutionary machine learning to address big data mining. ICIKS 2021, Springer LNBIP. doi\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. Generic GA-PPI-Net: generic evolutionary algorithm to detect semantic and topological biological communities. ICSOFT 2020, SciTePress. doi\nS. Ben Hamida, R. Gorsane, K. Gorsan Mestiri. Towards a better understanding of genetic operators for ordering optimization: application to the capacitated vehicle routing problem. ICSOFT 2020, SciTePress.\nK. Bousselmi, S. Ben Hamida, M. Rukoz. Bi-objective CSO for big data scientific workflows scheduling in the cloud: case of LIGO workflow. ICSOFT 2020, SciTePress.\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. GA-PPI-Net: a genetic algorithm for community detection in protein–protein interaction networks. Software Technologies, Springer CCIS, 2020. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Genetic programming over Spark for Higgs boson classification. BIS 2019, Springer LNBIP. doi\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. Genetic algorithm to detect different sizes’ communities from protein–protein interaction networks. ICSOFT 2019, SciTePress. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. A new adaptive sampling approach for genetic programming. ICDS 2019, IEEE.\n\n\n\n2015–2018\n\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Scale genetic programming for large data sets: case of Higgs bosons classification. KES 2018, Procedia Computer Science. doi\nM. Ben M’Barek, A. Borgi, W. Bedhiafi, S. Ben Hamida. Genetic algorithm for community detection in biological networks. KES 2018, Procedia Computer Science. doi Best Student Paper Award\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Sampling methods in genetic programming learners from large datasets: a comparative study. INNS Big Data 2016, Springer. doi\nS. Ben Hamida, M. Rukoz. Tuning active sampling techniques for evolutionary learner from big data sets: review and discussion. Workshop on High Performance Big Data Computing, IEEE 2016. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Hierarchical data topology based selection for large scale learning. Workshop on High Performance Big Data Computing, IEEE 2016. doi\nT. Cazenave, S. Ben Hamida. Forecasting financial volatility using nested Monte Carlo expression discovery. IEEE SSCI 2015. doi\n\n\n\nBefore 2015\n\nM. Mrad, S. Ben Hamida. Optimal quantization: evolutionary algorithm vs stochastic gradient. JCIS 2006. doi\nS. Ben Hamida, M. Schoenauer. ASCHEA: new results using adaptive segregational constraint handling. IEEE CEC 2002.\nS. Ben Hamida, M. Schoenauer. An adaptive algorithm for constrained optimization problems. PPSN VI, Springer LNCS, 2000.\nS. Ben Hamida, A. Petrowski. The need for improving the exploration operators for constrained optimization problems. IEEE CEC 2000. doi\nS. Ben Hamida, A. Racine, M. Schoenauer. Two evolutionary approaches to design phase plate for tailoring focal-plane irradiance profile. Artificial Evolution (EA’99), Springer LNCS, 2000.\nA. Petrowski, S. Ben Hamida. A logarithmic mutation operator to solve constrained optimization problems. GECCO 1999 (abstract).\nA. Racine, S. Ben Hamida, M. Schoenauer. Parametric coding vs genetic programming: a case study. EuroGP’99, late-breaking papers.",
-    "crumbs": [
-      "EN",
-      "Publications"
-    ]
-  },
-  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects & collaborations",
@@ -121,124 +44,47 @@
     ]
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
+    "objectID": "fr/encadrement.html",
+    "href": "fr/encadrement.html",
+    "title": "Encadrement",
     "section": "",
-    "text": "Keywords: evolutionary computation, genetic programming, evolutionary machine learning, active learning, large-scale and imbalanced data, explainable AI, graph-based learning, environmental DNA, marine microbiome, gut microbiome, inflammatory bowel diseases (Crohn’s disease), multimodal learning, knowledge graphs, bioinformatics, constrained optimization.",
+    "text": "En cours\n\nSoumaya Sabbehi (2026–) — Système hybride de machine learning multimodal et graphes de connaissances pour la prédiction et le suivi de la maladie de Crohn. Inscrite en janvier 2026 à l’École Polytechnique de Tunisie (laboratoire RISC) ; cotutelle avec l’Université Paris Dauphine–PSL (LAMSADE) en cours de mise en place (2026) ; codirection avec Safya Belghith (ENIT, directrice du laboratoire RISC).\nOlivia Mu (2024–) — Les objectifs européens de décarbonation du secteur automobile : quels facteurs pour les atteindre à l’horizon 2050 ? Thèse CIFRE avec AAAdata ; codirection avec Marc Baudry (EconomiX, Université Paris Nanterre).\n\nSoutenues\n\nHouria Braikia (2022–2026) — Application de techniques d’apprentissage automatique multi-paradigmes pour prédire la qualité écologique des environnements marins à l’aide de données d’ADN environnemental. Codirection avec Marta Rukoz (LAMSADE), contrat doctoral Dauphine–PSL. Soutenue le 28 avril 2026 (page de soutenance).\nMarwa Ben M’Barek (2018–2022) — Détection de communautés dans les grands réseaux. Application aux réseaux d’interactions de gènes. Cotutelle avec l’Université de Tunis El Manar ; co-encadrement avec Marta Rukoz et Amel Borgi (LIPAH). Soutenue le 14 octobre 2022 (page de soutenance). Best Student Paper Award, KES 2018.\nHmida Hmida (2015–2019) — Extension des programmes génétiques pour l’apprentissage supervisé à partir de très larges bases de données (Big Data). Cotutelle avec l’Université de Tunis El Manar ; co-encadrement avec Marta Rukoz et Amel Borgi (LIPAH). Code : gp-spark.\nWafa Abdelmalek (soutenue en 2011) — Prédiction de la volatilité implicite par la programmation génétique. Co-encadrement avec Fathi Abid (MODESFI, Université de Sfax).",
     "crumbs": [
-      "EN",
-      "Research"
+      "FR",
+      "Encadrement"
     ]
   },
   {
-    "objectID": "research.html#current-research",
-    "href": "research.html#current-research",
-    "title": "Research",
-    "section": "Current research",
-    "text": "Current research\n\n1. Scalable evolutionary machine learning\nGenetic programming (GP) for the classification of large data sets: active and adaptive sampling of training data, parallelization with Apache Spark, hybrid and ensemble approaches.\n\nAdaptive sampling for active learning with genetic programming — Cognitive Systems Research, 2021. doi\nAlgorithm vs processing manipulation to scale genetic programming to big data mining — Springer, 2023. doi\nGenetic programming over Spark for Higgs boson classification — BIS 2019. doi\nCode: gp-spark (H. Hmida).\n\n\n\n2. Machine learning for marine biodiversity\nPredicting the ecological quality of marine environments from environmental DNA (metabarcoding) and microbiome data; supervised, unsupervised and semi-supervised learning on graphs; ecological interpretability of models.\n\nA comprehensive preprocessing and feature engineering pipeline for ecological quality assessment in marine environments using eDNA metabarcoding and random forest — Transactions on Large-Scale Data- and Knowledge-Centered Systems (LNCS 16990, to appear).\nExplainable AI for marine ecological quality prediction — recommended by PCI Genomics, 2026. hal-05046103\nA unified framework for marine ecological quality prediction from DNA metabarcoding: supervised vs. unsupervised pathways — IEEE AIDIST 2026 (to appear).\n(AM)BI-LPA: label propagation on microbiome graphs for generalizable ecological quality assessment — ECAI 2025 workshop AISE. doi\nPhD thesis of H. Braikia (2026) — defence page.\n\n\n\n3. Machine learning for health: gut microbiome and inflammatory bowel diseases\nEarly prediction and longitudinal monitoring of inflammatory bowel diseases (IBD), in particular Crohn’s disease, from gut microbiome data and clinical biomarkers: preprocessing and dimensionality reduction of compositional microbiome data, explainable multimodal learning, knowledge graphs, and learning from imbalanced medical data. In collaboration with the RISC laboratory (ENIT, Tunis).\n\nOptimized preprocessing for IBD classification using microbiome data — ICIKS 2025.\nACTIVE SMOTE for imbalanced medical data classification — ICIKS 2023 Best Paper Award doi\nOngoing PhD of S. Sabbehi: hybrid multimodal machine learning and knowledge graphs for Crohn’s disease.\n\n\n\n4. Evolutionary algorithms for biological networks\nDetection of communities of variable sizes in protein–protein interaction (PPI) networks, combining semantic similarity (Gene Ontology) and topology.\n\nGA-PPI-Net: a genetic algorithm for community detection in PPI networks — Springer CCIS, 2020. doi\nGenetic algorithm for community detection in biological networks — KES 2018 Best Student Paper Award doi",
-    "crumbs": [
-      "EN",
-      "Research"
-    ]
-  },
-  {
-    "objectID": "research.html#earlier-research",
-    "href": "research.html#earlier-research",
-    "title": "Research",
-    "section": "Earlier research",
-    "text": "Earlier research\n\nSymbolic regression and computational finance — option model calibration and implied volatility forecasting with evolutionary algorithms and GP; nested Monte Carlo expression discovery. Journal of Computational Finance 2005 (with R. Cont, doi); Computational Intelligence 2016 (doi).\nConstrained and combinatorial evolutionary optimization — adaptive constraint handling (ASCHEA, PPSN 2000 and CEC 2002, with M. Schoenauer), genetic operators for vehicle routing, workflow scheduling in the cloud. PhD thesis: tel-03086421.",
-    "crumbs": [
-      "EN",
-      "Research"
-    ]
-  },
-  {
-    "objectID": "research.html#collaborations",
-    "href": "research.html#collaborations",
-    "title": "Research",
-    "section": "Collaborations",
-    "text": "Collaborations\nSee Projects & collaborations.",
-    "crumbs": [
-      "EN",
-      "Research"
-    ]
-  },
-  {
-    "objectID": "fr/publications.html",
-    "href": "fr/publications.html",
-    "title": "Publications",
+    "objectID": "fr/encadrement.html#thèses-de-doctorat-6-co-encadrées-4-soutenues-2-en-cours",
+    "href": "fr/encadrement.html#thèses-de-doctorat-6-co-encadrées-4-soutenues-2-en-cours",
+    "title": "Encadrement",
     "section": "",
-    "text": "Les textes intégraux sont disponibles sur HAL. Voir aussi Google Scholar et dblp.",
+    "text": "En cours\n\nSoumaya Sabbehi (2026–) — Système hybride de machine learning multimodal et graphes de connaissances pour la prédiction et le suivi de la maladie de Crohn. Inscrite en janvier 2026 à l’École Polytechnique de Tunisie (laboratoire RISC) ; cotutelle avec l’Université Paris Dauphine–PSL (LAMSADE) en cours de mise en place (2026) ; codirection avec Safya Belghith (ENIT, directrice du laboratoire RISC).\nOlivia Mu (2024–) — Les objectifs européens de décarbonation du secteur automobile : quels facteurs pour les atteindre à l’horizon 2050 ? Thèse CIFRE avec AAAdata ; codirection avec Marc Baudry (EconomiX, Université Paris Nanterre).\n\nSoutenues\n\nHouria Braikia (2022–2026) — Application de techniques d’apprentissage automatique multi-paradigmes pour prédire la qualité écologique des environnements marins à l’aide de données d’ADN environnemental. Codirection avec Marta Rukoz (LAMSADE), contrat doctoral Dauphine–PSL. Soutenue le 28 avril 2026 (page de soutenance).\nMarwa Ben M’Barek (2018–2022) — Détection de communautés dans les grands réseaux. Application aux réseaux d’interactions de gènes. Cotutelle avec l’Université de Tunis El Manar ; co-encadrement avec Marta Rukoz et Amel Borgi (LIPAH). Soutenue le 14 octobre 2022 (page de soutenance). Best Student Paper Award, KES 2018.\nHmida Hmida (2015–2019) — Extension des programmes génétiques pour l’apprentissage supervisé à partir de très larges bases de données (Big Data). Cotutelle avec l’Université de Tunis El Manar ; co-encadrement avec Marta Rukoz et Amel Borgi (LIPAH). Code : gp-spark.\nWafa Abdelmalek (soutenue en 2011) — Prédiction de la volatilité implicite par la programmation génétique. Co-encadrement avec Fathi Abid (MODESFI, Université de Sfax).",
     "crumbs": [
       "FR",
-      "Publications"
+      "Encadrement"
     ]
   },
   {
-    "objectID": "fr/publications.html#habilitation-et-thèse",
-    "href": "fr/publications.html#habilitation-et-thèse",
-    "title": "Publications",
-    "section": "Habilitation et thèse",
-    "text": "Habilitation et thèse\n\n\nS. Ben Hamida. Evolutionary Algorithms as Advanced Machine Learning Techniques — Applications and Scaling for Large Data Sets. Habilitation à diriger des recherches, Université Paris Dauphine–PSL, 2024. tel-05787780\nS. Ben Hamida. Algorithmes évolutionnaires : prise en compte des contraintes et application réelle. Thèse de doctorat, École polytechnique, 2001. tel-03086421",
+    "objectID": "fr/encadrement.html#mémoires-de-recherche-sélection",
+    "href": "fr/encadrement.html#mémoires-de-recherche-sélection",
+    "title": "Encadrement",
+    "section": "Mémoires de recherche (sélection)",
+    "text": "Mémoires de recherche (sélection)\n\nR. Sena (M2 IASD, Dauphine–PSL, 2021) — déséquilibre des classes en diagnostic médical → Best Paper Award, ICIKS 2023.\nG. Benjelloun (M2 IASD, Dauphine–PSL, 2019) — échantillonnage actif vs parallélisation Spark pour la programmation génétique.\nMémoires avec le LAMSADE et le laboratoire RISC–ENIT (2025–2026) : apprentissage fédéré et métaheuristiques, réduction de dimension pour le microbiome, IA explicable pour la prédiction des MICI.",
     "crumbs": [
       "FR",
-      "Publications"
+      "Encadrement"
     ]
   },
   {
-    "objectID": "fr/publications.html#ouvrage",
-    "href": "fr/publications.html#ouvrage",
-    "title": "Publications",
-    "section": "Ouvrage",
-    "text": "Ouvrage\n\n\nA. Petrowski, S. Ben Hamida. Evolutionary Algorithms. Computer Engineering Series, Metaheuristics Set, vol. 9. ISTE–Wiley, 2017. ISBN 978-1-84821-804-8.",
+    "objectID": "fr/encadrement.html#jurys-et-suivi-de-thèses",
+    "href": "fr/encadrement.html#jurys-et-suivi-de-thèses",
+    "title": "Encadrement",
+    "section": "Jurys et suivi de thèses",
+    "text": "Jurys et suivi de thèses\n\nRapporteure : Sorbonne Université – LIP6 (2024, 2026), Université Paris 8 (2026), Université Paris-Est Créteil (2025).\nExaminatrice : Université Savoie Mont Blanc (2024).\nComités de suivi individuel (CSI) : doctorants de première année du LAMSADE (depuis 2024) ; V. Bastidas Schade, thèse en cotutelle au MODAL’X, Université Paris Nanterre (sélection de modèle pour la régression spatiale avec validation croisée adaptée aux données dépendantes) ; Université Paris 8 ; Université Savoie Mont Blanc.",
     "crumbs": [
       "FR",
-      "Publications"
-    ]
-  },
-  {
-    "objectID": "fr/publications.html#articles-de-revues-et-prépublication-recommandée",
-    "href": "fr/publications.html#articles-de-revues-et-prépublication-recommandée",
-    "title": "Publications",
-    "section": "Articles de revues et prépublication recommandée",
-    "text": "Articles de revues et prépublication recommandée\n\n\nH. Braikia, S. Ben Hamida, M. Rukoz. A comprehensive preprocessing and feature engineering pipeline for ecological quality assessment in marine environments using eDNA metabarcoding and random forest. Transactions on Large-Scale Data- and Knowledge-Centered Systems LXII, Special Issue on Advances in Data-Centric Artificial Intelligence, LNCS 16990, Springer. Accepté en juillet 2026, à paraître. volume\nH. Braikia, S. Ben Hamida, M. Rukoz. Explainable AI for marine ecological quality prediction: integrating microbiome data, metadata, and diversity. Prépublication évaluée par les pairs et recommandée par Peer Community In Genomics, 2026. hal-05046103\nS. Ben Hamida, H. Hmida, A. Borgi, M. Rukoz. Adaptive sampling for active learning with genetic programming. Cognitive Systems Research, 65:23–39, 2021. doi\nS. Ben Hamida, W. Abdelmalek, F. Abid. Applying dynamic training-subset selection methods using genetic programming for forecasting implied volatility. Computational Intelligence, 32(3):369–390, 2016. doi\nW. Abdelmalek, S. Ben Hamida, F. Abid. Selecting the best forecasting-implied volatility model using genetic programming. Journal of Applied Mathematics and Decision Sciences, 2009.\nS. Ben Hamida, R. Cont. Recovering volatility from option prices by evolutionary optimization. The Journal of Computational Finance, 8(4):43–76, 2005. doi",
-    "crumbs": [
-      "FR",
-      "Publications"
-    ]
-  },
-  {
-    "objectID": "fr/publications.html#chapitres-douvrages",
-    "href": "fr/publications.html#chapitres-douvrages",
-    "title": "Publications",
-    "section": "Chapitres d’ouvrages",
-    "text": "Chapitres d’ouvrages\n\n\nS. Ben Hamida, H. Hmida. Algorithm vs processing manipulation to scale genetic programming to big data mining. In Metaheuristics for Machine Learning, pp. 179–199. Springer, 2023. doi\nS. Ben Hamida. Extension of evolutionary algorithms to constrained optimization. In P. Siarry (dir.), Metaheuristics, pp. 329–356. Springer, 2016. doi\nA. Petrowski, S. Ben Hamida. Evolutionary algorithms. In P. Siarry (dir.), Metaheuristics, pp. 115–178. Springer, 2016. doi\nA. Petrowski, S. Ben Hamida. Les algorithmes évolutionnaires. In P. Siarry (dir.), Métaheuristiques, pp. 115–173. Eyrolles, 2014.\nS. Ben Hamida. Extensions des algorithmes évolutionnaires à l’optimisation sous contraintes. In P. Siarry (dir.), Métaheuristiques, pp. 313–336. Eyrolles, 2014.\nF. Abid, W. Abdelmalek, S. Ben Hamida. Dynamic hedging using generated genetic programming implied volatility models. In Genetic Programming — New Approaches and Successful Applications. InTech, 2012. doi",
-    "crumbs": [
-      "FR",
-      "Publications"
-    ]
-  },
-  {
-    "objectID": "fr/publications.html#prix",
-    "href": "fr/publications.html#prix",
-    "title": "Publications",
-    "section": "Prix",
-    "text": "Prix\n\nBest Paper Award, ICIKS 2023 — ACTIVE SMOTE for imbalanced medical data classification (avec R. Sena).\nBest Student Paper Award, KES 2018 — Genetic algorithm for community detection in biological networks (avec M. Ben M’Barek et al.).\nPrix de l’Institut Europlace de Finance — calibration évolutionnaire de modèles d’options (avec R. Cont).",
-    "crumbs": [
-      "FR",
-      "Publications"
-    ]
-  },
-  {
-    "objectID": "fr/publications.html#communications-et-ateliers",
-    "href": "fr/publications.html#communications-et-ateliers",
-    "title": "Publications",
-    "section": "Communications et ateliers",
-    "text": "Communications et ateliers\n\n\n2025–2026\n\nH. Braikia, S. Ben Hamida, M. Rukoz. A unified framework for marine ecological quality prediction from DNA metabarcoding: supervised vs. unsupervised pathways. IEEE AIDIST 2026, Gammarth, Tunisia (to appear).\nS. Sabbehi, W. Mefteh, S. Ben Hamida. Optimized preprocessing for IBD classification using microbiome data. ICIKS 2025, Springer LNBIP (to appear).\nS. Ben Hamida, T. S. Abdoulaye, H. Braikia. An integrated framework for microbiome data analysis in marine biodiversity studies. ICIKS 2025, Springer LNBIP (to appear).\nH. Braikia, S. Ben Hamida, M. Rukoz. Unsupervised machine learning for predicting marine ecological quality based on microbiome data. KES-IDT 2025, Springer, 2026. doi\nH. Braikia, S. Ben Hamida, M. Rukoz. (AM)BI-LPA: label propagation on microbiome graphs for generalizable ecological quality assessment. AISE workshop, ECAI 2025. doi\nH. Braikia, S. Ben Hamida, M. Rukoz. Efficient data preprocessing for ecological quality assessment in marine environments. ICAISE 2024, Springer LNNS, 2025. doi\n\n\n\n2023–2024\n\nH. Braikia, S. Ben Hamida, M. Rukoz. Random forest classifier for marine biodiversity analysis. ISCV 2024, IEEE. doi\nM. Ben M’Barek, S. Ben Hamida, A. Borgi, M. Rukoz. Evolutionary graph-clustering vs evolutionary cluster-detection approaches for community identification in PPI networks. ICIKS 2023, Springer LNBIP, 2024. doi\nR. Sena, S. Ben Hamida. ACTIVE SMOTE for imbalanced medical data classification. ICIKS 2023, Springer LNBIP, 2024. doi Best Paper Award\n\n\n\n2019–2021\n\nM. Ben M’Barek, S. Ben Hamida, A. Borgi, M. Rukoz. GA-PPI-Net approach vs analytical approaches for community detection in PPI networks. KES 2021, Procedia Computer Science. doi\nS. Ben Hamida, G. Benjelloun. Extending DEAP with active sampling for evolutionary supervised learning. ICSOFT 2021, SciTePress.\nS. Ben Hamida, G. Benjelloun, H. Hmida. Trends of evolutionary machine learning to address big data mining. ICIKS 2021, Springer LNBIP. doi\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. Generic GA-PPI-Net: generic evolutionary algorithm to detect semantic and topological biological communities. ICSOFT 2020, SciTePress. doi\nS. Ben Hamida, R. Gorsane, K. Gorsan Mestiri. Towards a better understanding of genetic operators for ordering optimization: application to the capacitated vehicle routing problem. ICSOFT 2020, SciTePress.\nK. Bousselmi, S. Ben Hamida, M. Rukoz. Bi-objective CSO for big data scientific workflows scheduling in the cloud: case of LIGO workflow. ICSOFT 2020, SciTePress.\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. GA-PPI-Net: a genetic algorithm for community detection in protein–protein interaction networks. Software Technologies, Springer CCIS, 2020. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Genetic programming over Spark for Higgs boson classification. BIS 2019, Springer LNBIP. doi\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. Genetic algorithm to detect different sizes’ communities from protein–protein interaction networks. ICSOFT 2019, SciTePress. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. A new adaptive sampling approach for genetic programming. ICDS 2019, IEEE.\n\n\n\n2015–2018\n\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Scale genetic programming for large data sets: case of Higgs bosons classification. KES 2018, Procedia Computer Science. doi\nM. Ben M’Barek, A. Borgi, W. Bedhiafi, S. Ben Hamida. Genetic algorithm for community detection in biological networks. KES 2018, Procedia Computer Science. doi Best Student Paper Award\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Sampling methods in genetic programming learners from large datasets: a comparative study. INNS Big Data 2016, Springer. doi\nS. Ben Hamida, M. Rukoz. Tuning active sampling techniques for evolutionary learner from big data sets: review and discussion. Workshop on High Performance Big Data Computing, IEEE 2016. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Hierarchical data topology based selection for large scale learning. Workshop on High Performance Big Data Computing, IEEE 2016. doi\nT. Cazenave, S. Ben Hamida. Forecasting financial volatility using nested Monte Carlo expression discovery. IEEE SSCI 2015. doi\n\n\n\nBefore 2015\n\nM. Mrad, S. Ben Hamida. Optimal quantization: evolutionary algorithm vs stochastic gradient. JCIS 2006. doi\nS. Ben Hamida, M. Schoenauer. ASCHEA: new results using adaptive segregational constraint handling. IEEE CEC 2002.\nS. Ben Hamida, M. Schoenauer. An adaptive algorithm for constrained optimization problems. PPSN VI, Springer LNCS, 2000.\nS. Ben Hamida, A. Petrowski. The need for improving the exploration operators for constrained optimization problems. IEEE CEC 2000. doi\nS. Ben Hamida, A. Racine, M. Schoenauer. Two evolutionary approaches to design phase plate for tailoring focal-plane irradiance profile. Artificial Evolution (EA’99), Springer LNCS, 2000.\nA. Petrowski, S. Ben Hamida. A logarithmic mutation operator to solve constrained optimization problems. GECCO 1999 (abstract).\nA. Racine, S. Ben Hamida, M. Schoenauer. Parametric coding vs genetic programming: a case study. EuroGP’99, late-breaking papers.",
-    "crumbs": [
-      "FR",
-      "Publications"
+      "Encadrement"
     ]
   },
   {
@@ -283,204 +129,6 @@
     "crumbs": [
       "FR",
       "Accueil"
-    ]
-  },
-  {
-    "objectID": "fr/encadrement.html",
-    "href": "fr/encadrement.html",
-    "title": "Encadrement",
-    "section": "",
-    "text": "En cours\n\nSoumaya Sabbehi (2026–) — Système hybride de machine learning multimodal et graphes de connaissances pour la prédiction et le suivi de la maladie de Crohn. Inscrite en janvier 2026 à l’École Polytechnique de Tunisie (laboratoire RISC) ; cotutelle avec l’Université Paris Dauphine–PSL (LAMSADE) en cours de mise en place (2026) ; codirection avec Safya Belghith (ENIT, directrice du laboratoire RISC).\nOlivia Mu (2024–) — Les objectifs européens de décarbonation du secteur automobile : quels facteurs pour les atteindre à l’horizon 2050 ? Thèse CIFRE avec AAAdata ; codirection avec Marc Baudry (EconomiX, Université Paris Nanterre).\n\nSoutenues\n\nHouria Braikia (2022–2026) — Application de techniques d’apprentissage automatique multi-paradigmes pour prédire la qualité écologique des environnements marins à l’aide de données d’ADN environnemental. Codirection avec Marta Rukoz (LAMSADE), contrat doctoral Dauphine–PSL. Soutenue le 28 avril 2026 (page de soutenance).\nMarwa Ben M’Barek (2018–2022) — Détection de communautés dans les grands réseaux. Application aux réseaux d’interactions de gènes. Cotutelle avec l’Université de Tunis El Manar ; co-encadrement avec Marta Rukoz et Amel Borgi (LIPAH). Soutenue le 14 octobre 2022 (page de soutenance). Best Student Paper Award, KES 2018.\nHmida Hmida (2015–2019) — Extension des programmes génétiques pour l’apprentissage supervisé à partir de très larges bases de données (Big Data). Cotutelle avec l’Université de Tunis El Manar ; co-encadrement avec Marta Rukoz et Amel Borgi (LIPAH). Code : gp-spark.\nWafa Abdelmalek (soutenue en 2011) — Prédiction de la volatilité implicite par la programmation génétique. Co-encadrement avec Fathi Abid (MODESFI, Université de Sfax).",
-    "crumbs": [
-      "FR",
-      "Encadrement"
-    ]
-  },
-  {
-    "objectID": "fr/encadrement.html#thèses-de-doctorat-6-co-encadrées-4-soutenues-2-en-cours",
-    "href": "fr/encadrement.html#thèses-de-doctorat-6-co-encadrées-4-soutenues-2-en-cours",
-    "title": "Encadrement",
-    "section": "",
-    "text": "En cours\n\nSoumaya Sabbehi (2026–) — Système hybride de machine learning multimodal et graphes de connaissances pour la prédiction et le suivi de la maladie de Crohn. Inscrite en janvier 2026 à l’École Polytechnique de Tunisie (laboratoire RISC) ; cotutelle avec l’Université Paris Dauphine–PSL (LAMSADE) en cours de mise en place (2026) ; codirection avec Safya Belghith (ENIT, directrice du laboratoire RISC).\nOlivia Mu (2024–) — Les objectifs européens de décarbonation du secteur automobile : quels facteurs pour les atteindre à l’horizon 2050 ? Thèse CIFRE avec AAAdata ; codirection avec Marc Baudry (EconomiX, Université Paris Nanterre).\n\nSoutenues\n\nHouria Braikia (2022–2026) — Application de techniques d’apprentissage automatique multi-paradigmes pour prédire la qualité écologique des environnements marins à l’aide de données d’ADN environnemental. Codirection avec Marta Rukoz (LAMSADE), contrat doctoral Dauphine–PSL. Soutenue le 28 avril 2026 (page de soutenance).\nMarwa Ben M’Barek (2018–2022) — Détection de communautés dans les grands réseaux. Application aux réseaux d’interactions de gènes. Cotutelle avec l’Université de Tunis El Manar ; co-encadrement avec Marta Rukoz et Amel Borgi (LIPAH). Soutenue le 14 octobre 2022 (page de soutenance). Best Student Paper Award, KES 2018.\nHmida Hmida (2015–2019) — Extension des programmes génétiques pour l’apprentissage supervisé à partir de très larges bases de données (Big Data). Cotutelle avec l’Université de Tunis El Manar ; co-encadrement avec Marta Rukoz et Amel Borgi (LIPAH). Code : gp-spark.\nWafa Abdelmalek (soutenue en 2011) — Prédiction de la volatilité implicite par la programmation génétique. Co-encadrement avec Fathi Abid (MODESFI, Université de Sfax).",
-    "crumbs": [
-      "FR",
-      "Encadrement"
-    ]
-  },
-  {
-    "objectID": "fr/encadrement.html#mémoires-de-recherche-sélection",
-    "href": "fr/encadrement.html#mémoires-de-recherche-sélection",
-    "title": "Encadrement",
-    "section": "Mémoires de recherche (sélection)",
-    "text": "Mémoires de recherche (sélection)\n\nR. Sena (M2 IASD, Dauphine–PSL, 2021) — déséquilibre des classes en diagnostic médical → Best Paper Award, ICIKS 2023.\nG. Benjelloun (M2 IASD, Dauphine–PSL, 2019) — échantillonnage actif vs parallélisation Spark pour la programmation génétique.\nMémoires avec le LAMSADE et le laboratoire RISC–ENIT (2025–2026) : apprentissage fédéré et métaheuristiques, réduction de dimension pour le microbiome, IA explicable pour la prédiction des MICI.",
-    "crumbs": [
-      "FR",
-      "Encadrement"
-    ]
-  },
-  {
-    "objectID": "fr/encadrement.html#jurys-et-suivi-de-thèses",
-    "href": "fr/encadrement.html#jurys-et-suivi-de-thèses",
-    "title": "Encadrement",
-    "section": "Jurys et suivi de thèses",
-    "text": "Jurys et suivi de thèses\n\nRapporteure : Sorbonne Université – LIP6 (2024, 2026), Université Paris 8 (2026), Université Paris-Est Créteil (2025).\nExaminatrice : Université Savoie Mont Blanc (2024).\nComités de suivi individuel (CSI) : doctorants de première année du LAMSADE (depuis 2024), Université Paris 8, Université Savoie Mont Blanc.",
-    "crumbs": [
-      "FR",
-      "Encadrement"
-    ]
-  },
-  {
-    "objectID": "fr/projets.html",
-    "href": "fr/projets.html",
-    "title": "Projets et collaborations",
-    "section": "",
-    "text": "Consortium BleuAct — Le bleu en action : pour une production halio-alimentaire éco-innovante et durable (CDR2024ES01, Tunisie). Membre du comité scientifique, depuis 2025.\nApprentissage automatique pour le microbiote intestinal et les MICI — collaboration avec le laboratoire RISC (ENIT, Université de Tunis El Manar), depuis 2024 : co-encadrement de mémoires de recherche, publications communes (ICIKS 2025) et thèse de S. Sabbehi (depuis 2026, École Polytechnique de Tunisie ; cotutelle avec Dauphine–PSL en cours de mise en place).\nApprentissage automatique pour la qualité écologique marine à partir de l’ADN environnemental (depuis 2022) — lancé avec un contrat doctoral Dauphine–PSL (thèse de H. Braikia, soutenue en 2026, avec M. Rukoz). Production à ce jour : 1 article de revue (TLDKS, à paraître), 5 communications internationales, 1 article d’atelier (ECAI 2025) et 1 prépublication recommandée par PCI Genomics ; travaux et publications en cours.\nProgrammation génétique à grande échelle et détection de communautés dans les réseaux biologiques (depuis 2015) — deux thèses en cotutelle entre Dauphine–PSL (LAMSADE) et l’Université de Tunis El Manar (LIPAH, A. Borgi), soutenues en 2019 et 2022. Production à ce jour : 1 article de revue, 1 chapitre d’ouvrage, 12 communications internationales et 2 articles d’atelier ; travaux et publications en cours.\nThèse CIFRE avec AAAdata (2024–2027) — objectifs européens de décarbonation du secteur automobile ; codirection avec EconomiX (Université Paris Nanterre).",
-    "crumbs": [
-      "FR",
-      "Projets et collaborations"
-    ]
-  },
-  {
-    "objectID": "fr/projets.html#en-cours",
-    "href": "fr/projets.html#en-cours",
-    "title": "Projets et collaborations",
-    "section": "",
-    "text": "Consortium BleuAct — Le bleu en action : pour une production halio-alimentaire éco-innovante et durable (CDR2024ES01, Tunisie). Membre du comité scientifique, depuis 2025.\nApprentissage automatique pour le microbiote intestinal et les MICI — collaboration avec le laboratoire RISC (ENIT, Université de Tunis El Manar), depuis 2024 : co-encadrement de mémoires de recherche, publications communes (ICIKS 2025) et thèse de S. Sabbehi (depuis 2026, École Polytechnique de Tunisie ; cotutelle avec Dauphine–PSL en cours de mise en place).\nApprentissage automatique pour la qualité écologique marine à partir de l’ADN environnemental (depuis 2022) — lancé avec un contrat doctoral Dauphine–PSL (thèse de H. Braikia, soutenue en 2026, avec M. Rukoz). Production à ce jour : 1 article de revue (TLDKS, à paraître), 5 communications internationales, 1 article d’atelier (ECAI 2025) et 1 prépublication recommandée par PCI Genomics ; travaux et publications en cours.\nProgrammation génétique à grande échelle et détection de communautés dans les réseaux biologiques (depuis 2015) — deux thèses en cotutelle entre Dauphine–PSL (LAMSADE) et l’Université de Tunis El Manar (LIPAH, A. Borgi), soutenues en 2019 et 2022. Production à ce jour : 1 article de revue, 1 chapitre d’ouvrage, 12 communications internationales et 2 articles d’atelier ; travaux et publications en cours.\nThèse CIFRE avec AAAdata (2024–2027) — objectifs européens de décarbonation du secteur automobile ; codirection avec EconomiX (Université Paris Nanterre).",
-    "crumbs": [
-      "FR",
-      "Projets et collaborations"
-    ]
-  },
-  {
-    "objectID": "fr/projets.html#projets-et-contrats-passés",
-    "href": "fr/projets.html#projets-et-contrats-passés",
-    "title": "Projets et collaborations",
-    "section": "Projets et contrats passés",
-    "text": "Projets et contrats passés\n\nDIGITAL-SKILLS (2018–2019) — projet d’innovation pédagogique financé par la ComUE Université Paris Lumières (AMI) ; co-porteuse.\nTournées de véhicules et opérateurs génétiques — collaboration de recherche avec InstaDeep (ICSOFT 2020).\nCalibration évolutionnaire de modèles d’options (2002–2004) — collaboration de recherche avec le Crédit Commercial de France (groupe HSBC), avec R. Cont ; prix de l’Institut Europlace de Finance.\nRéseau européen INGENET (Networked Industrial Design and Control Applications using Genetic Algorithms and Evolution Strategies, 1998–2000) — représentante du CMAP, École polytechnique.",
-    "crumbs": [
-      "FR",
-      "Projets et collaborations"
-    ]
-  },
-  {
-    "objectID": "fr/projets.html#collaborations",
-    "href": "fr/projets.html#collaborations",
-    "title": "Projets et collaborations",
-    "section": "Collaborations",
-    "text": "Collaborations\n\nAcadémiques : LAMSADE, Dauphine–PSL (M. Rukoz, T. Cazenave) ; LIPAH, Université de Tunis El Manar (A. Borgi) ; laboratoire RISC, ENIT (S. Belghith, W. Mefteh) ; EconomiX, Université Paris Nanterre (M. Baudry) ; MODESFI, Université de Sfax (F. Abid).\nIndustrielles : AAAdata, InstaDeep, CCF–HSBC.",
-    "crumbs": [
-      "FR",
-      "Projets et collaborations"
-    ]
-  },
-  {
-    "objectID": "supervision.html",
-    "href": "supervision.html",
-    "title": "Supervision",
-    "section": "",
-    "text": "Ongoing\n\nSoumaya Sabbehi (2026–) — Hybrid multimodal machine learning and knowledge graph system for predicting and monitoring Crohn’s disease. PhD registered at École Polytechnique de Tunisie (RISC laboratory) in January 2026; joint supervision (cotutelle) with Université Paris Dauphine–PSL (LAMSADE) being established (2026); co-supervised with Safya Belghith (ENIT, director of the RISC laboratory).\nOlivia Mu (2024–) — European decarbonisation targets for the automotive sector: which factors to reach them by 2050? CIFRE PhD with AAAdata; co-supervised with Marc Baudry (EconomiX, Université Paris Nanterre).\n\nDefended\n\nHouria Braikia (2022–2026) — Multi-paradigm machine learning techniques to predict the ecological quality of marine environments from environmental DNA data. Co-supervised with Marta Rukoz (LAMSADE), Dauphine–PSL doctoral contract. Defended on 28 April 2026 (defence page).\nMarwa Ben M’Barek (2018–2022) — Community detection in large networks: application to gene interaction networks. Joint PhD with Université de Tunis El Manar; co-supervised with Marta Rukoz and Amel Borgi (LIPAH). Defended on 14 October 2022 (defence page). Best Student Paper Award, KES 2018.\nHmida Hmida (2015–2019) — Extending genetic programs for supervised learning from very large databases (Big Data). Joint PhD with Université de Tunis El Manar; co-supervised with Marta Rukoz and Amel Borgi (LIPAH). Code: gp-spark.\nWafa Abdelmalek (defended 2011) — Forecasting implied volatility with genetic programming. Co-supervised with Fathi Abid (MODESFI, Université de Sfax).",
-    "crumbs": [
-      "EN",
-      "Supervision"
-    ]
-  },
-  {
-    "objectID": "supervision.html#phd-theses-6-co-supervised-4-defended-2-ongoing",
-    "href": "supervision.html#phd-theses-6-co-supervised-4-defended-2-ongoing",
-    "title": "Supervision",
-    "section": "",
-    "text": "Ongoing\n\nSoumaya Sabbehi (2026–) — Hybrid multimodal machine learning and knowledge graph system for predicting and monitoring Crohn’s disease. PhD registered at École Polytechnique de Tunisie (RISC laboratory) in January 2026; joint supervision (cotutelle) with Université Paris Dauphine–PSL (LAMSADE) being established (2026); co-supervised with Safya Belghith (ENIT, director of the RISC laboratory).\nOlivia Mu (2024–) — European decarbonisation targets for the automotive sector: which factors to reach them by 2050? CIFRE PhD with AAAdata; co-supervised with Marc Baudry (EconomiX, Université Paris Nanterre).\n\nDefended\n\nHouria Braikia (2022–2026) — Multi-paradigm machine learning techniques to predict the ecological quality of marine environments from environmental DNA data. Co-supervised with Marta Rukoz (LAMSADE), Dauphine–PSL doctoral contract. Defended on 28 April 2026 (defence page).\nMarwa Ben M’Barek (2018–2022) — Community detection in large networks: application to gene interaction networks. Joint PhD with Université de Tunis El Manar; co-supervised with Marta Rukoz and Amel Borgi (LIPAH). Defended on 14 October 2022 (defence page). Best Student Paper Award, KES 2018.\nHmida Hmida (2015–2019) — Extending genetic programs for supervised learning from very large databases (Big Data). Joint PhD with Université de Tunis El Manar; co-supervised with Marta Rukoz and Amel Borgi (LIPAH). Code: gp-spark.\nWafa Abdelmalek (defended 2011) — Forecasting implied volatility with genetic programming. Co-supervised with Fathi Abid (MODESFI, Université de Sfax).",
-    "crumbs": [
-      "EN",
-      "Supervision"
-    ]
-  },
-  {
-    "objectID": "supervision.html#research-masters-theses-selection",
-    "href": "supervision.html#research-masters-theses-selection",
-    "title": "Supervision",
-    "section": "Research master’s theses (selection)",
-    "text": "Research master’s theses (selection)\n\nR. Sena (M2 IASD, Dauphine–PSL, 2021) — class imbalance in medical diagnosis → Best Paper Award, ICIKS 2023.\nG. Benjelloun (M2 IASD, Dauphine–PSL, 2019) — active sampling vs Spark parallelization for genetic programming.\nResearch projects with LAMSADE and RISC–ENIT (2025–2026): federated learning and metaheuristics, dimensionality reduction for microbiome data, explainable AI for IBD prediction.",
-    "crumbs": [
-      "EN",
-      "Supervision"
-    ]
-  },
-  {
-    "objectID": "supervision.html#phd-committees",
-    "href": "supervision.html#phd-committees",
-    "title": "Supervision",
-    "section": "PhD committees",
-    "text": "PhD committees\n\nReviewer (rapporteure): Sorbonne Université – LIP6 (2024, 2026), Université Paris 8 (2026), Université Paris-Est Créteil (2025).\nExaminer: Université Savoie Mont Blanc (2024).\nThesis monitoring committees (CSI): first-year PhD students of LAMSADE (since 2024), Université Paris 8, Université Savoie Mont Blanc.",
-    "crumbs": [
-      "EN",
-      "Supervision"
-    ]
-  },
-  {
-    "objectID": "fr/enseignement.html",
-    "href": "fr/enseignement.html",
-    "title": "Enseignement et responsabilités",
-    "section": "",
-    "text": "Plus de 25 ans d’enseignement de la licence au doctorat, en formation initiale et en apprentissage, auprès de publics informaticiens et non informaticiens.",
-    "crumbs": [
-      "FR",
-      "Enseignement et responsabilités"
-    ]
-  },
-  {
-    "objectID": "fr/enseignement.html#enseignements-doctoraux-école-doctorale-de-dauphinepsl",
-    "href": "fr/enseignement.html#enseignements-doctoraux-école-doctorale-de-dauphinepsl",
-    "title": "Enseignement et responsabilités",
-    "section": "Enseignements doctoraux (école doctorale de Dauphine–PSL)",
-    "text": "Enseignements doctoraux (école doctorale de Dauphine–PSL)\n\nEvolutionary Machine Learning (18 h) : programmation génétique pour la régression symbolique et la classification interprétable, clustering évolutionnaire et détection de communautés, passage à l’échelle, apprentissage d’ensemble évolutionnaire, sélection et construction d’attributs, optimisation des hyperparamètres, neuro-évolution.\nEvolutionary Algorithms for Optimization and Machine Learning (18 h, 2019).",
-    "crumbs": [
-      "FR",
-      "Enseignement et responsabilités"
-    ]
-  },
-  {
-    "objectID": "fr/enseignement.html#enseignements-actuels-université-paris-nanterre",
-    "href": "fr/enseignement.html#enseignements-actuels-université-paris-nanterre",
-    "title": "Enseignement et responsabilités",
-    "section": "Enseignements actuels (Université Paris Nanterre)",
-    "text": "Enseignements actuels (Université Paris Nanterre)\n\nApprentissage automatique (M2 MIAGE, M2 D3S) : régression, classification, clustering, apprentissage d’ensemble, échantillonnage, sélection de modèles.\nBases de données et NoSQL (L2 à M1) : modèle relationnel, SQL avancé, optimisation de requêtes, MongoDB, Neo4j, Cassandra.\nPython pour l’analyse de données (M1–M2 économie) : NumPy, Pandas, visualisation.\n\nÉgalement : Advanced Machine Learning II (en anglais, ESILV, 2024–2025) ; Bases de données avancées (M2 IASD, Dauphine–PSL, 2023–2026).",
-    "crumbs": [
-      "FR",
-      "Enseignement et responsabilités"
-    ]
-  },
-  {
-    "objectID": "fr/enseignement.html#responsabilités",
-    "href": "fr/enseignement.html#responsabilités",
-    "title": "Enseignement et responsabilités",
-    "section": "Responsabilités",
-    "text": "Responsabilités\n\nCo-responsable du master IES–D3S (Data Science for Social Sciences), Université Paris Nanterre (depuis 2022).\nMembre de la commission consultative de discipline (section 27), Université Paris Nanterre (depuis 2017).\nVice-présidente (2024) et membre (2013, 2021) de comités de sélection.\nCorrespondante établissement du cours Compétences numériques (plus de 2 000 étudiants par semestre, 2015–2020).\nAncienne directrice du département Informatique appliquée, ESTI Tunis (2004–2008).",
-    "crumbs": [
-      "FR",
-      "Enseignement et responsabilités"
-    ]
-  },
-  {
-    "objectID": "fr/enseignement.html#communauté-scientifique",
-    "href": "fr/enseignement.html#communauté-scientifique",
-    "title": "Enseignement et responsabilités",
-    "section": "Communauté scientifique",
-    "text": "Communauté scientifique\n\nComités de programme : ICIKS (2021, 2023, 2025), Artificial Evolution 2017, PPSN 2002 et 2004.\nRelectrice pour : Applied Intelligence (Springer, 7 relectures depuis 2021), SoftwareX (Elsevier, 2026), Expert Systems with Applications (Elsevier, depuis 2020), Journal of Multi-Criteria Decision Analysis (Wiley, depuis 2024) ; auparavant Evolutionary Computation (MIT Press) et Quantitative Finance. Relectures vérifiées : ORCID.\nOrganisation : coordinatrice d’axe et présidente de séance, IEEE AIDIST 2026 (Gammarth, Tunisie, 2026) ; track chair, ICIKS 2023.\nComité scientifique du consortium de recherche BleuAct — Le bleu en action : pour une production halio-alimentaire éco-innovante et durable (CDR2024ES01, Tunisie), depuis 2025.\nMédiation scientifique : programme 1 scientifique – 1 classe : Chiche ! (depuis 2022).",
-    "crumbs": [
-      "FR",
-      "Enseignement et responsabilités"
-    ]
-  },
-  {
-    "objectID": "fr/enseignement.html#conférences-invitées-et-tutoriels-sélection",
-    "href": "fr/enseignement.html#conférences-invitées-et-tutoriels-sélection",
-    "title": "Enseignement et responsabilités",
-    "section": "Conférences invitées et tutoriels (sélection)",
-    "text": "Conférences invitées et tutoriels (sélection)\n\nDarwin dans la boucle — LLM et évolution : trente ans de co-évolution entre apprentissage et algorithmes évolutionnaires — conférencière invitée, 2e Symposium Doctoral Francophone en Intelligence Artificielle (SDFIA 2026), ESIEA, 26 novembre 2026.\nAdvanced Machine Learning: Ensemble, Active and Evolutionary Learning — laboratoire RISC, ENIT, Tunis, 2023.\nTrends to Scale Machine Learning Algorithms for Big Data Analytics — CUPS 2023, Tunis ; école thématique Microservices and Big Data Management, Nanterre, 2023.\nGenetic Programming as an Advanced Machine Learning Technique for Big Data Mining — Nanterre, 2019.",
-    "crumbs": [
-      "FR",
-      "Enseignement et responsabilités"
     ]
   },
   {
@@ -561,6 +209,435 @@
     ]
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Sana Ben Hamida",
+    "section": "",
+    "text": "Université Paris Nanterre — UFR SEGMI, Department of Mathematics and Computer Science\nLAMSADE (UMR CNRS 7243), Université Paris Dauphine–PSL — associate researcher",
+    "crumbs": [
+      "EN",
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Sana Ben Hamida",
+    "section": "About",
+    "text": "About\nMy research lies at the interface of evolutionary computation and machine learning. I develop evolutionary learning methods — genetic programming, active and adaptive sampling, ensemble and hybrid approaches — that scale to large, high-dimensional and imbalanced data. Since 2022, this work has focused on bioinformatics, environment and health: predicting the ecological quality of marine environments from environmental DNA and microbiome data, predicting inflammatory bowel diseases, with particular attention to the explainability of models.\nI received my PhD from École polytechnique (2001, advisor: Marc Schoenauer) and my habilitation (HDR) from Université Paris Dauphine–PSL (2024, tel-05787780). I have more than 25 years of experience in higher education, from bachelor to doctoral level.\n\n\n6PhD theses co-supervised (4 defended)\n\n\n43peer-reviewed publications (journals, book chapters, international conferences)\n\n\n1reference book (ISTE–Wiley, 2017)\n\n\n13papers in CORE A/B conferences\n\n\n2best paper awards (ICIKS 2023, KES 2018)\n\n\n5PhD juries (4 as reviewer)",
+    "crumbs": [
+      "EN",
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Sana Ben Hamida",
+    "section": "News",
+    "text": "News\n\nNovember 2026 — Invited speaker at the 2nd French-speaking Doctoral Symposium on AI (SDFIA 2026, ESIEA): Darwin in the loop — LLMs and evolution: thirty years of co-evolution between learning and evolutionary algorithms.\nOctober 2026 — Coordination of the track AI as a lever for ecological resilience, IEEE AIDIST 2026 international conference, Gammarth, Tunisia, 29–31 October 2026; chair of session 1.\nJuly 2026 — Paper on eDNA-based ecological quality assessment accepted in Transactions on Large-Scale Data- and Knowledge-Centered Systems (Springer LNCS, special issue on data-centric AI).\nApril 2026 — Houria Braikia defended her PhD on multi-paradigm machine learning for marine ecological quality (defence page).\n2026 — Our preprint Explainable AI for marine ecological quality prediction (hal-05046103) was recommended by Peer Community In Genomics.\nJanuary 2026 — Start of the PhD of Soumaya Sabbehi on multimodal machine learning and knowledge graphs for Crohn’s disease (École Polytechnique de Tunisie; cotutelle with Dauphine–PSL being established).",
+    "crumbs": [
+      "EN",
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Sana Ben Hamida",
+    "section": "Contact",
+    "text": "Contact\nsbenhami [at] parisnanterre.fr",
+    "crumbs": [
+      "EN",
+      "Home"
+    ]
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Full texts are available on HAL. See also Google Scholar and dblp.",
+    "crumbs": [
+      "EN",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#habilitation-and-phd-thesis",
+    "href": "publications.html#habilitation-and-phd-thesis",
+    "title": "Publications",
+    "section": "Habilitation and PhD thesis",
+    "text": "Habilitation and PhD thesis\n\n\nS. Ben Hamida. Evolutionary Algorithms as Advanced Machine Learning Techniques — Applications and Scaling for Large Data Sets. Habilitation (HDR), Université Paris Dauphine–PSL, 2024. tel-05787780\nS. Ben Hamida. Algorithmes évolutionnaires : prise en compte des contraintes et application réelle. PhD thesis, École polytechnique, 2001. tel-03086421",
+    "crumbs": [
+      "EN",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#book",
+    "href": "publications.html#book",
+    "title": "Publications",
+    "section": "Book",
+    "text": "Book\n\n\nA. Petrowski, S. Ben Hamida. Evolutionary Algorithms. Computer Engineering Series, Metaheuristics Set, vol. 9. ISTE–Wiley, 2017. ISBN 978-1-84821-804-8.",
+    "crumbs": [
+      "EN",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#journal-articles-and-recommended-preprint",
+    "href": "publications.html#journal-articles-and-recommended-preprint",
+    "title": "Publications",
+    "section": "Journal articles and recommended preprint",
+    "text": "Journal articles and recommended preprint\n\n\nH. Braikia, S. Ben Hamida, M. Rukoz. A comprehensive preprocessing and feature engineering pipeline for ecological quality assessment in marine environments using eDNA metabarcoding and random forest. Transactions on Large-Scale Data- and Knowledge-Centered Systems LXII, Special Issue on Advances in Data-Centric Artificial Intelligence, LNCS 16990, Springer. Accepted July 2026, to appear. volume\nH. Braikia, S. Ben Hamida, M. Rukoz. Explainable AI for marine ecological quality prediction: integrating microbiome data, metadata, and diversity. Peer-reviewed preprint recommended by Peer Community In Genomics, 2026. hal-05046103\nS. Ben Hamida, H. Hmida, A. Borgi, M. Rukoz. Adaptive sampling for active learning with genetic programming. Cognitive Systems Research, 65:23–39, 2021. doi\nS. Ben Hamida, W. Abdelmalek, F. Abid. Applying dynamic training-subset selection methods using genetic programming for forecasting implied volatility. Computational Intelligence, 32(3):369–390, 2016. doi\nW. Abdelmalek, S. Ben Hamida, F. Abid. Selecting the best forecasting-implied volatility model using genetic programming. Journal of Applied Mathematics and Decision Sciences, 2009.\nS. Ben Hamida, R. Cont. Recovering volatility from option prices by evolutionary optimization. The Journal of Computational Finance, 8(4):43–76, 2005. doi",
+    "crumbs": [
+      "EN",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#book-chapters",
+    "href": "publications.html#book-chapters",
+    "title": "Publications",
+    "section": "Book chapters",
+    "text": "Book chapters\n\n\nS. Ben Hamida, H. Hmida. Algorithm vs processing manipulation to scale genetic programming to big data mining. In Metaheuristics for Machine Learning, pp. 179–199. Springer, 2023. doi\nS. Ben Hamida. Extension of evolutionary algorithms to constrained optimization. In P. Siarry (ed.), Metaheuristics, pp. 329–356. Springer, 2016. doi\nA. Petrowski, S. Ben Hamida. Evolutionary algorithms. In P. Siarry (ed.), Metaheuristics, pp. 115–178. Springer, 2016. doi\nA. Petrowski, S. Ben Hamida. Les algorithmes évolutionnaires. In P. Siarry (dir.), Métaheuristiques, pp. 115–173. Eyrolles, 2014.\nS. Ben Hamida. Extensions des algorithmes évolutionnaires à l’optimisation sous contraintes. In P. Siarry (dir.), Métaheuristiques, pp. 313–336. Eyrolles, 2014.\nF. Abid, W. Abdelmalek, S. Ben Hamida. Dynamic hedging using generated genetic programming implied volatility models. In Genetic Programming — New Approaches and Successful Applications. InTech, 2012. doi",
+    "crumbs": [
+      "EN",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#awards",
+    "href": "publications.html#awards",
+    "title": "Publications",
+    "section": "Awards",
+    "text": "Awards\n\nBest Paper Award, ICIKS 2023 — ACTIVE SMOTE for imbalanced medical data classification (with R. Sena).\nBest Student Paper Award, KES 2018 — Genetic algorithm for community detection in biological networks (with M. Ben M’Barek et al.).\nInstitut Europlace de Finance Prize — evolutionary calibration of option pricing models (with R. Cont).",
+    "crumbs": [
+      "EN",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "publications.html#conference-and-workshop-papers",
+    "href": "publications.html#conference-and-workshop-papers",
+    "title": "Publications",
+    "section": "Conference and workshop papers",
+    "text": "Conference and workshop papers\n\n\n2025–2026\n\nH. Braikia, S. Ben Hamida, M. Rukoz. A unified framework for marine ecological quality prediction from DNA metabarcoding: supervised vs. unsupervised pathways. IEEE AIDIST 2026, Gammarth, Tunisia (to appear).\nS. Sabbehi, W. Mefteh, S. Ben Hamida. Optimized preprocessing for IBD classification using microbiome data. ICIKS 2025, Springer LNBIP (to appear).\nS. Ben Hamida, T. S. Abdoulaye, H. Braikia. An integrated framework for microbiome data analysis in marine biodiversity studies. ICIKS 2025, Springer LNBIP (to appear).\nH. Braikia, S. Ben Hamida, M. Rukoz. Unsupervised machine learning for predicting marine ecological quality based on microbiome data. KES-IDT 2025, Springer, 2026. doi\nH. Braikia, S. Ben Hamida, M. Rukoz. (AM)BI-LPA: label propagation on microbiome graphs for generalizable ecological quality assessment. AISE workshop, ECAI 2025. doi\nH. Braikia, S. Ben Hamida, M. Rukoz. Efficient data preprocessing for ecological quality assessment in marine environments. ICAISE 2024, Springer LNNS, 2025. doi\n\n\n\n2023–2024\n\nH. Braikia, S. Ben Hamida, M. Rukoz. Random forest classifier for marine biodiversity analysis. ISCV 2024, IEEE. doi\nM. Ben M’Barek, S. Ben Hamida, A. Borgi, M. Rukoz. Evolutionary graph-clustering vs evolutionary cluster-detection approaches for community identification in PPI networks. ICIKS 2023, Springer LNBIP, 2024. doi\nR. Sena, S. Ben Hamida. ACTIVE SMOTE for imbalanced medical data classification. ICIKS 2023, Springer LNBIP, 2024. doi Best Paper Award\n\n\n\n2019–2021\n\nM. Ben M’Barek, S. Ben Hamida, A. Borgi, M. Rukoz. GA-PPI-Net approach vs analytical approaches for community detection in PPI networks. KES 2021, Procedia Computer Science. doi\nS. Ben Hamida, G. Benjelloun. Extending DEAP with active sampling for evolutionary supervised learning. ICSOFT 2021, SciTePress.\nS. Ben Hamida, G. Benjelloun, H. Hmida. Trends of evolutionary machine learning to address big data mining. ICIKS 2021, Springer LNBIP. doi\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. Generic GA-PPI-Net: generic evolutionary algorithm to detect semantic and topological biological communities. ICSOFT 2020, SciTePress. doi\nS. Ben Hamida, R. Gorsane, K. Gorsan Mestiri. Towards a better understanding of genetic operators for ordering optimization: application to the capacitated vehicle routing problem. ICSOFT 2020, SciTePress.\nK. Bousselmi, S. Ben Hamida, M. Rukoz. Bi-objective CSO for big data scientific workflows scheduling in the cloud: case of LIGO workflow. ICSOFT 2020, SciTePress.\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. GA-PPI-Net: a genetic algorithm for community detection in protein–protein interaction networks. Software Technologies, Springer CCIS, 2020. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Genetic programming over Spark for Higgs boson classification. BIS 2019, Springer LNBIP. doi\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. Genetic algorithm to detect different sizes’ communities from protein–protein interaction networks. ICSOFT 2019, SciTePress. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. A new adaptive sampling approach for genetic programming. ICDS 2019, IEEE.\n\n\n\n2015–2018\n\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Scale genetic programming for large data sets: case of Higgs bosons classification. KES 2018, Procedia Computer Science. doi\nM. Ben M’Barek, A. Borgi, W. Bedhiafi, S. Ben Hamida. Genetic algorithm for community detection in biological networks. KES 2018, Procedia Computer Science. doi Best Student Paper Award\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Sampling methods in genetic programming learners from large datasets: a comparative study. INNS Big Data 2016, Springer. doi\nS. Ben Hamida, M. Rukoz. Tuning active sampling techniques for evolutionary learner from big data sets: review and discussion. Workshop on High Performance Big Data Computing, IEEE 2016. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Hierarchical data topology based selection for large scale learning. Workshop on High Performance Big Data Computing, IEEE 2016. doi\nT. Cazenave, S. Ben Hamida. Forecasting financial volatility using nested Monte Carlo expression discovery. IEEE SSCI 2015. doi\n\n\n\nBefore 2015\n\nM. Mrad, S. Ben Hamida. Optimal quantization: evolutionary algorithm vs stochastic gradient. JCIS 2006. doi\nS. Ben Hamida, M. Schoenauer. ASCHEA: new results using adaptive segregational constraint handling. IEEE CEC 2002.\nS. Ben Hamida, M. Schoenauer. An adaptive algorithm for constrained optimization problems. PPSN VI, Springer LNCS, 2000.\nS. Ben Hamida, A. Petrowski. The need for improving the exploration operators for constrained optimization problems. IEEE CEC 2000. doi\nS. Ben Hamida, A. Racine, M. Schoenauer. Two evolutionary approaches to design phase plate for tailoring focal-plane irradiance profile. Artificial Evolution (EA’99), Springer LNCS, 2000.\nA. Petrowski, S. Ben Hamida. A logarithmic mutation operator to solve constrained optimization problems. GECCO 1999 (abstract).\nA. Racine, S. Ben Hamida, M. Schoenauer. Parametric coding vs genetic programming: a case study. EuroGP’99, late-breaking papers.",
+    "crumbs": [
+      "EN",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Keywords: evolutionary computation, genetic programming, evolutionary machine learning, active learning, large-scale and imbalanced data, explainable AI, graph-based learning, environmental DNA, marine microbiome, gut microbiome, inflammatory bowel diseases (Crohn’s disease), multimodal learning, knowledge graphs, bioinformatics, constrained optimization.",
+    "crumbs": [
+      "EN",
+      "Research"
+    ]
+  },
+  {
+    "objectID": "research.html#current-research",
+    "href": "research.html#current-research",
+    "title": "Research",
+    "section": "Current research",
+    "text": "Current research\n\n1. Scalable evolutionary machine learning\nGenetic programming (GP) for the classification of large data sets: active and adaptive sampling of training data, parallelization with Apache Spark, hybrid and ensemble approaches.\n\nAdaptive sampling for active learning with genetic programming — Cognitive Systems Research, 2021. doi\nAlgorithm vs processing manipulation to scale genetic programming to big data mining — Springer, 2023. doi\nGenetic programming over Spark for Higgs boson classification — BIS 2019. doi\nCode: gp-spark (H. Hmida).\n\n\n\n2. Machine learning for marine biodiversity\nPredicting the ecological quality of marine environments from environmental DNA (metabarcoding) and microbiome data; supervised, unsupervised and semi-supervised learning on graphs; ecological interpretability of models.\n\nA comprehensive preprocessing and feature engineering pipeline for ecological quality assessment in marine environments using eDNA metabarcoding and random forest — Transactions on Large-Scale Data- and Knowledge-Centered Systems (LNCS 16990, to appear).\nExplainable AI for marine ecological quality prediction — recommended by PCI Genomics, 2026. hal-05046103\nA unified framework for marine ecological quality prediction from DNA metabarcoding: supervised vs. unsupervised pathways — IEEE AIDIST 2026 (to appear).\n(AM)BI-LPA: label propagation on microbiome graphs for generalizable ecological quality assessment — ECAI 2025 workshop AISE. doi\nPhD thesis of H. Braikia (2026) — defence page.\n\n\n\n3. Machine learning for health: gut microbiome and inflammatory bowel diseases\nEarly prediction and longitudinal monitoring of inflammatory bowel diseases (IBD), in particular Crohn’s disease, from gut microbiome data and clinical biomarkers: preprocessing and dimensionality reduction of compositional microbiome data, explainable multimodal learning, knowledge graphs, and learning from imbalanced medical data. In collaboration with the RISC laboratory (ENIT, Tunis).\n\nOptimized preprocessing for IBD classification using microbiome data — ICIKS 2025.\nACTIVE SMOTE for imbalanced medical data classification — ICIKS 2023 Best Paper Award doi\nOngoing PhD of S. Sabbehi: hybrid multimodal machine learning and knowledge graphs for Crohn’s disease.\n\n\n\n4. Evolutionary algorithms for biological networks\nDetection of communities of variable sizes in protein–protein interaction (PPI) networks, combining semantic similarity (Gene Ontology) and topology.\n\nGA-PPI-Net: a genetic algorithm for community detection in PPI networks — Springer CCIS, 2020. doi\nGenetic algorithm for community detection in biological networks — KES 2018 Best Student Paper Award doi",
+    "crumbs": [
+      "EN",
+      "Research"
+    ]
+  },
+  {
+    "objectID": "research.html#earlier-research",
+    "href": "research.html#earlier-research",
+    "title": "Research",
+    "section": "Earlier research",
+    "text": "Earlier research\n\nSymbolic regression and computational finance — option model calibration and implied volatility forecasting with evolutionary algorithms and GP; nested Monte Carlo expression discovery. Journal of Computational Finance 2005 (with R. Cont, doi); Computational Intelligence 2016 (doi).\nConstrained and combinatorial evolutionary optimization — adaptive constraint handling (ASCHEA, PPSN 2000 and CEC 2002, with M. Schoenauer), genetic operators for vehicle routing, workflow scheduling in the cloud. PhD thesis: tel-03086421.",
+    "crumbs": [
+      "EN",
+      "Research"
+    ]
+  },
+  {
+    "objectID": "research.html#collaborations",
+    "href": "research.html#collaborations",
+    "title": "Research",
+    "section": "Collaborations",
+    "text": "Collaborations\nSee Projects & collaborations.",
+    "crumbs": [
+      "EN",
+      "Research"
+    ]
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum vitae",
+    "section": "",
+    "text": "Download the CV (PDF)",
+    "crumbs": [
+      "EN",
+      "Curriculum vitae"
+    ]
+  },
+  {
+    "objectID": "cv.html#positions",
+    "href": "cv.html#positions",
+    "title": "Curriculum vitae",
+    "section": "Positions",
+    "text": "Positions\n\nSince 2003 — Associate Professor (Maîtresse de conférences), Université Paris Nanterre; hors classe since 2024.\nSince 2014 — Associate researcher, LAMSADE (UMR CNRS 7243), Université Paris Dauphine–PSL.\n2004–2010 — Associate Professor, ESTI (now ENICarthage), Tunis.\n2002–2004 — Postdoctoral researcher, then research consultant, Crédit Commercial de France (HSBC group), Paris.\n2000–2002 — Teaching and research assistant (ATER), IUT de Villetaneuse, Université Paris 13.",
+    "crumbs": [
+      "EN",
+      "Curriculum vitae"
+    ]
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum vitae",
+    "section": "Education",
+    "text": "Education\n\n2024 — Habilitation (HDR) in computer science, Université Paris Dauphine–PSL. Evolutionary Algorithms as Advanced Machine Learning Techniques — Applications and Scaling for Large Data Sets. tel-05787780\n2001 — PhD in computer science, École polytechnique (CMAP), advisor: Marc Schoenauer. Evolutionary algorithms: constraint handling and real-world application. tel-03086421\n1997 — DEA (MSc), Université Paris 7 and INSTN (CEA Saclay).",
+    "crumbs": [
+      "EN",
+      "Curriculum vitae"
+    ]
+  },
+  {
+    "objectID": "supervision.html",
+    "href": "supervision.html",
+    "title": "Supervision",
+    "section": "",
+    "text": "Ongoing\n\nSoumaya Sabbehi (2026–) — Hybrid multimodal machine learning and knowledge graph system for predicting and monitoring Crohn’s disease. PhD registered at École Polytechnique de Tunisie (RISC laboratory) in January 2026; joint supervision (cotutelle) with Université Paris Dauphine–PSL (LAMSADE) being established (2026); co-supervised with Safya Belghith (ENIT, director of the RISC laboratory).\nOlivia Mu (2024–) — European decarbonisation targets for the automotive sector: which factors to reach them by 2050? CIFRE PhD with AAAdata; co-supervised with Marc Baudry (EconomiX, Université Paris Nanterre).\n\nDefended\n\nHouria Braikia (2022–2026) — Multi-paradigm machine learning techniques to predict the ecological quality of marine environments from environmental DNA data. Co-supervised with Marta Rukoz (LAMSADE), Dauphine–PSL doctoral contract. Defended on 28 April 2026 (defence page).\nMarwa Ben M’Barek (2018–2022) — Community detection in large networks: application to gene interaction networks. Joint PhD with Université de Tunis El Manar; co-supervised with Marta Rukoz and Amel Borgi (LIPAH). Defended on 14 October 2022 (defence page). Best Student Paper Award, KES 2018.\nHmida Hmida (2015–2019) — Extending genetic programs for supervised learning from very large databases (Big Data). Joint PhD with Université de Tunis El Manar; co-supervised with Marta Rukoz and Amel Borgi (LIPAH). Code: gp-spark.\nWafa Abdelmalek (defended 2011) — Forecasting implied volatility with genetic programming. Co-supervised with Fathi Abid (MODESFI, Université de Sfax).",
+    "crumbs": [
+      "EN",
+      "Supervision"
+    ]
+  },
+  {
+    "objectID": "supervision.html#phd-theses-6-co-supervised-4-defended-2-ongoing",
+    "href": "supervision.html#phd-theses-6-co-supervised-4-defended-2-ongoing",
+    "title": "Supervision",
+    "section": "",
+    "text": "Ongoing\n\nSoumaya Sabbehi (2026–) — Hybrid multimodal machine learning and knowledge graph system for predicting and monitoring Crohn’s disease. PhD registered at École Polytechnique de Tunisie (RISC laboratory) in January 2026; joint supervision (cotutelle) with Université Paris Dauphine–PSL (LAMSADE) being established (2026); co-supervised with Safya Belghith (ENIT, director of the RISC laboratory).\nOlivia Mu (2024–) — European decarbonisation targets for the automotive sector: which factors to reach them by 2050? CIFRE PhD with AAAdata; co-supervised with Marc Baudry (EconomiX, Université Paris Nanterre).\n\nDefended\n\nHouria Braikia (2022–2026) — Multi-paradigm machine learning techniques to predict the ecological quality of marine environments from environmental DNA data. Co-supervised with Marta Rukoz (LAMSADE), Dauphine–PSL doctoral contract. Defended on 28 April 2026 (defence page).\nMarwa Ben M’Barek (2018–2022) — Community detection in large networks: application to gene interaction networks. Joint PhD with Université de Tunis El Manar; co-supervised with Marta Rukoz and Amel Borgi (LIPAH). Defended on 14 October 2022 (defence page). Best Student Paper Award, KES 2018.\nHmida Hmida (2015–2019) — Extending genetic programs for supervised learning from very large databases (Big Data). Joint PhD with Université de Tunis El Manar; co-supervised with Marta Rukoz and Amel Borgi (LIPAH). Code: gp-spark.\nWafa Abdelmalek (defended 2011) — Forecasting implied volatility with genetic programming. Co-supervised with Fathi Abid (MODESFI, Université de Sfax).",
+    "crumbs": [
+      "EN",
+      "Supervision"
+    ]
+  },
+  {
+    "objectID": "supervision.html#research-masters-theses-selection",
+    "href": "supervision.html#research-masters-theses-selection",
+    "title": "Supervision",
+    "section": "Research master’s theses (selection)",
+    "text": "Research master’s theses (selection)\n\nR. Sena (M2 IASD, Dauphine–PSL, 2021) — class imbalance in medical diagnosis → Best Paper Award, ICIKS 2023.\nG. Benjelloun (M2 IASD, Dauphine–PSL, 2019) — active sampling vs Spark parallelization for genetic programming.\nResearch projects with LAMSADE and RISC–ENIT (2025–2026): federated learning and metaheuristics, dimensionality reduction for microbiome data, explainable AI for IBD prediction.",
+    "crumbs": [
+      "EN",
+      "Supervision"
+    ]
+  },
+  {
+    "objectID": "supervision.html#phd-committees",
+    "href": "supervision.html#phd-committees",
+    "title": "Supervision",
+    "section": "PhD committees",
+    "text": "PhD committees\n\nReviewer (rapporteure): Sorbonne Université – LIP6 (2024, 2026), Université Paris 8 (2026), Université Paris-Est Créteil (2025).\nExaminer: Université Savoie Mont Blanc (2024).\nThesis monitoring committees (CSI): first-year PhD students of LAMSADE (since 2024); V. Bastidas Schade, joint PhD at MODAL’X, Université Paris Nanterre (model selection for spatial regression with cross-validation adapted to dependent data); Université Paris 8; Université Savoie Mont Blanc.",
+    "crumbs": [
+      "EN",
+      "Supervision"
+    ]
+  },
+  {
+    "objectID": "fr/publications.html",
+    "href": "fr/publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Les textes intégraux sont disponibles sur HAL. Voir aussi Google Scholar et dblp.",
+    "crumbs": [
+      "FR",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "fr/publications.html#habilitation-et-thèse",
+    "href": "fr/publications.html#habilitation-et-thèse",
+    "title": "Publications",
+    "section": "Habilitation et thèse",
+    "text": "Habilitation et thèse\n\n\nS. Ben Hamida. Evolutionary Algorithms as Advanced Machine Learning Techniques — Applications and Scaling for Large Data Sets. Habilitation à diriger des recherches, Université Paris Dauphine–PSL, 2024. tel-05787780\nS. Ben Hamida. Algorithmes évolutionnaires : prise en compte des contraintes et application réelle. Thèse de doctorat, École polytechnique, 2001. tel-03086421",
+    "crumbs": [
+      "FR",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "fr/publications.html#ouvrage",
+    "href": "fr/publications.html#ouvrage",
+    "title": "Publications",
+    "section": "Ouvrage",
+    "text": "Ouvrage\n\n\nA. Petrowski, S. Ben Hamida. Evolutionary Algorithms. Computer Engineering Series, Metaheuristics Set, vol. 9. ISTE–Wiley, 2017. ISBN 978-1-84821-804-8.",
+    "crumbs": [
+      "FR",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "fr/publications.html#articles-de-revues-et-prépublication-recommandée",
+    "href": "fr/publications.html#articles-de-revues-et-prépublication-recommandée",
+    "title": "Publications",
+    "section": "Articles de revues et prépublication recommandée",
+    "text": "Articles de revues et prépublication recommandée\n\n\nH. Braikia, S. Ben Hamida, M. Rukoz. A comprehensive preprocessing and feature engineering pipeline for ecological quality assessment in marine environments using eDNA metabarcoding and random forest. Transactions on Large-Scale Data- and Knowledge-Centered Systems LXII, Special Issue on Advances in Data-Centric Artificial Intelligence, LNCS 16990, Springer. Accepté en juillet 2026, à paraître. volume\nH. Braikia, S. Ben Hamida, M. Rukoz. Explainable AI for marine ecological quality prediction: integrating microbiome data, metadata, and diversity. Prépublication évaluée par les pairs et recommandée par Peer Community In Genomics, 2026. hal-05046103\nS. Ben Hamida, H. Hmida, A. Borgi, M. Rukoz. Adaptive sampling for active learning with genetic programming. Cognitive Systems Research, 65:23–39, 2021. doi\nS. Ben Hamida, W. Abdelmalek, F. Abid. Applying dynamic training-subset selection methods using genetic programming for forecasting implied volatility. Computational Intelligence, 32(3):369–390, 2016. doi\nW. Abdelmalek, S. Ben Hamida, F. Abid. Selecting the best forecasting-implied volatility model using genetic programming. Journal of Applied Mathematics and Decision Sciences, 2009.\nS. Ben Hamida, R. Cont. Recovering volatility from option prices by evolutionary optimization. The Journal of Computational Finance, 8(4):43–76, 2005. doi",
+    "crumbs": [
+      "FR",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "fr/publications.html#chapitres-douvrages",
+    "href": "fr/publications.html#chapitres-douvrages",
+    "title": "Publications",
+    "section": "Chapitres d’ouvrages",
+    "text": "Chapitres d’ouvrages\n\n\nS. Ben Hamida, H. Hmida. Algorithm vs processing manipulation to scale genetic programming to big data mining. In Metaheuristics for Machine Learning, pp. 179–199. Springer, 2023. doi\nS. Ben Hamida. Extension of evolutionary algorithms to constrained optimization. In P. Siarry (dir.), Metaheuristics, pp. 329–356. Springer, 2016. doi\nA. Petrowski, S. Ben Hamida. Evolutionary algorithms. In P. Siarry (dir.), Metaheuristics, pp. 115–178. Springer, 2016. doi\nA. Petrowski, S. Ben Hamida. Les algorithmes évolutionnaires. In P. Siarry (dir.), Métaheuristiques, pp. 115–173. Eyrolles, 2014.\nS. Ben Hamida. Extensions des algorithmes évolutionnaires à l’optimisation sous contraintes. In P. Siarry (dir.), Métaheuristiques, pp. 313–336. Eyrolles, 2014.\nF. Abid, W. Abdelmalek, S. Ben Hamida. Dynamic hedging using generated genetic programming implied volatility models. In Genetic Programming — New Approaches and Successful Applications. InTech, 2012. doi",
+    "crumbs": [
+      "FR",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "fr/publications.html#prix",
+    "href": "fr/publications.html#prix",
+    "title": "Publications",
+    "section": "Prix",
+    "text": "Prix\n\nBest Paper Award, ICIKS 2023 — ACTIVE SMOTE for imbalanced medical data classification (avec R. Sena).\nBest Student Paper Award, KES 2018 — Genetic algorithm for community detection in biological networks (avec M. Ben M’Barek et al.).\nPrix de l’Institut Europlace de Finance — calibration évolutionnaire de modèles d’options (avec R. Cont).",
+    "crumbs": [
+      "FR",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "fr/publications.html#communications-et-ateliers",
+    "href": "fr/publications.html#communications-et-ateliers",
+    "title": "Publications",
+    "section": "Communications et ateliers",
+    "text": "Communications et ateliers\n\n\n2025–2026\n\nH. Braikia, S. Ben Hamida, M. Rukoz. A unified framework for marine ecological quality prediction from DNA metabarcoding: supervised vs. unsupervised pathways. IEEE AIDIST 2026, Gammarth, Tunisia (to appear).\nS. Sabbehi, W. Mefteh, S. Ben Hamida. Optimized preprocessing for IBD classification using microbiome data. ICIKS 2025, Springer LNBIP (to appear).\nS. Ben Hamida, T. S. Abdoulaye, H. Braikia. An integrated framework for microbiome data analysis in marine biodiversity studies. ICIKS 2025, Springer LNBIP (to appear).\nH. Braikia, S. Ben Hamida, M. Rukoz. Unsupervised machine learning for predicting marine ecological quality based on microbiome data. KES-IDT 2025, Springer, 2026. doi\nH. Braikia, S. Ben Hamida, M. Rukoz. (AM)BI-LPA: label propagation on microbiome graphs for generalizable ecological quality assessment. AISE workshop, ECAI 2025. doi\nH. Braikia, S. Ben Hamida, M. Rukoz. Efficient data preprocessing for ecological quality assessment in marine environments. ICAISE 2024, Springer LNNS, 2025. doi\n\n\n\n2023–2024\n\nH. Braikia, S. Ben Hamida, M. Rukoz. Random forest classifier for marine biodiversity analysis. ISCV 2024, IEEE. doi\nM. Ben M’Barek, S. Ben Hamida, A. Borgi, M. Rukoz. Evolutionary graph-clustering vs evolutionary cluster-detection approaches for community identification in PPI networks. ICIKS 2023, Springer LNBIP, 2024. doi\nR. Sena, S. Ben Hamida. ACTIVE SMOTE for imbalanced medical data classification. ICIKS 2023, Springer LNBIP, 2024. doi Best Paper Award\n\n\n\n2019–2021\n\nM. Ben M’Barek, S. Ben Hamida, A. Borgi, M. Rukoz. GA-PPI-Net approach vs analytical approaches for community detection in PPI networks. KES 2021, Procedia Computer Science. doi\nS. Ben Hamida, G. Benjelloun. Extending DEAP with active sampling for evolutionary supervised learning. ICSOFT 2021, SciTePress.\nS. Ben Hamida, G. Benjelloun, H. Hmida. Trends of evolutionary machine learning to address big data mining. ICIKS 2021, Springer LNBIP. doi\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. Generic GA-PPI-Net: generic evolutionary algorithm to detect semantic and topological biological communities. ICSOFT 2020, SciTePress. doi\nS. Ben Hamida, R. Gorsane, K. Gorsan Mestiri. Towards a better understanding of genetic operators for ordering optimization: application to the capacitated vehicle routing problem. ICSOFT 2020, SciTePress.\nK. Bousselmi, S. Ben Hamida, M. Rukoz. Bi-objective CSO for big data scientific workflows scheduling in the cloud: case of LIGO workflow. ICSOFT 2020, SciTePress.\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. GA-PPI-Net: a genetic algorithm for community detection in protein–protein interaction networks. Software Technologies, Springer CCIS, 2020. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Genetic programming over Spark for Higgs boson classification. BIS 2019, Springer LNBIP. doi\nM. Ben M’Barek, A. Borgi, S. Ben Hamida, M. Rukoz. Genetic algorithm to detect different sizes’ communities from protein–protein interaction networks. ICSOFT 2019, SciTePress. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. A new adaptive sampling approach for genetic programming. ICDS 2019, IEEE.\n\n\n\n2015–2018\n\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Scale genetic programming for large data sets: case of Higgs bosons classification. KES 2018, Procedia Computer Science. doi\nM. Ben M’Barek, A. Borgi, W. Bedhiafi, S. Ben Hamida. Genetic algorithm for community detection in biological networks. KES 2018, Procedia Computer Science. doi Best Student Paper Award\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Sampling methods in genetic programming learners from large datasets: a comparative study. INNS Big Data 2016, Springer. doi\nS. Ben Hamida, M. Rukoz. Tuning active sampling techniques for evolutionary learner from big data sets: review and discussion. Workshop on High Performance Big Data Computing, IEEE 2016. doi\nH. Hmida, S. Ben Hamida, A. Borgi, M. Rukoz. Hierarchical data topology based selection for large scale learning. Workshop on High Performance Big Data Computing, IEEE 2016. doi\nT. Cazenave, S. Ben Hamida. Forecasting financial volatility using nested Monte Carlo expression discovery. IEEE SSCI 2015. doi\n\n\n\nBefore 2015\n\nM. Mrad, S. Ben Hamida. Optimal quantization: evolutionary algorithm vs stochastic gradient. JCIS 2006. doi\nS. Ben Hamida, M. Schoenauer. ASCHEA: new results using adaptive segregational constraint handling. IEEE CEC 2002.\nS. Ben Hamida, M. Schoenauer. An adaptive algorithm for constrained optimization problems. PPSN VI, Springer LNCS, 2000.\nS. Ben Hamida, A. Petrowski. The need for improving the exploration operators for constrained optimization problems. IEEE CEC 2000. doi\nS. Ben Hamida, A. Racine, M. Schoenauer. Two evolutionary approaches to design phase plate for tailoring focal-plane irradiance profile. Artificial Evolution (EA’99), Springer LNCS, 2000.\nA. Petrowski, S. Ben Hamida. A logarithmic mutation operator to solve constrained optimization problems. GECCO 1999 (abstract).\nA. Racine, S. Ben Hamida, M. Schoenauer. Parametric coding vs genetic programming: a case study. EuroGP’99, late-breaking papers.",
+    "crumbs": [
+      "FR",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "fr/projets.html",
+    "href": "fr/projets.html",
+    "title": "Projets et collaborations",
+    "section": "",
+    "text": "Consortium BleuAct — Le bleu en action : pour une production halio-alimentaire éco-innovante et durable (CDR2024ES01, Tunisie). Membre du comité scientifique, depuis 2025.\nApprentissage automatique pour le microbiote intestinal et les MICI — collaboration avec le laboratoire RISC (ENIT, Université de Tunis El Manar), depuis 2024 : co-encadrement de mémoires de recherche, publications communes (ICIKS 2025) et thèse de S. Sabbehi (depuis 2026, École Polytechnique de Tunisie ; cotutelle avec Dauphine–PSL en cours de mise en place).\nApprentissage automatique pour la qualité écologique marine à partir de l’ADN environnemental (depuis 2022) — lancé avec un contrat doctoral Dauphine–PSL (thèse de H. Braikia, soutenue en 2026, avec M. Rukoz). Production à ce jour : 1 article de revue (TLDKS, à paraître), 5 communications internationales, 1 article d’atelier (ECAI 2025) et 1 prépublication recommandée par PCI Genomics ; travaux et publications en cours.\nProgrammation génétique à grande échelle et détection de communautés dans les réseaux biologiques (depuis 2015) — deux thèses en cotutelle entre Dauphine–PSL (LAMSADE) et l’Université de Tunis El Manar (LIPAH, A. Borgi), soutenues en 2019 et 2022. Production à ce jour : 1 article de revue, 1 chapitre d’ouvrage, 12 communications internationales et 2 articles d’atelier ; travaux et publications en cours.\nThèse CIFRE avec AAAdata (2024–2027) — objectifs européens de décarbonation du secteur automobile ; codirection avec EconomiX (Université Paris Nanterre).",
+    "crumbs": [
+      "FR",
+      "Projets et collaborations"
+    ]
+  },
+  {
+    "objectID": "fr/projets.html#en-cours",
+    "href": "fr/projets.html#en-cours",
+    "title": "Projets et collaborations",
+    "section": "",
+    "text": "Consortium BleuAct — Le bleu en action : pour une production halio-alimentaire éco-innovante et durable (CDR2024ES01, Tunisie). Membre du comité scientifique, depuis 2025.\nApprentissage automatique pour le microbiote intestinal et les MICI — collaboration avec le laboratoire RISC (ENIT, Université de Tunis El Manar), depuis 2024 : co-encadrement de mémoires de recherche, publications communes (ICIKS 2025) et thèse de S. Sabbehi (depuis 2026, École Polytechnique de Tunisie ; cotutelle avec Dauphine–PSL en cours de mise en place).\nApprentissage automatique pour la qualité écologique marine à partir de l’ADN environnemental (depuis 2022) — lancé avec un contrat doctoral Dauphine–PSL (thèse de H. Braikia, soutenue en 2026, avec M. Rukoz). Production à ce jour : 1 article de revue (TLDKS, à paraître), 5 communications internationales, 1 article d’atelier (ECAI 2025) et 1 prépublication recommandée par PCI Genomics ; travaux et publications en cours.\nProgrammation génétique à grande échelle et détection de communautés dans les réseaux biologiques (depuis 2015) — deux thèses en cotutelle entre Dauphine–PSL (LAMSADE) et l’Université de Tunis El Manar (LIPAH, A. Borgi), soutenues en 2019 et 2022. Production à ce jour : 1 article de revue, 1 chapitre d’ouvrage, 12 communications internationales et 2 articles d’atelier ; travaux et publications en cours.\nThèse CIFRE avec AAAdata (2024–2027) — objectifs européens de décarbonation du secteur automobile ; codirection avec EconomiX (Université Paris Nanterre).",
+    "crumbs": [
+      "FR",
+      "Projets et collaborations"
+    ]
+  },
+  {
+    "objectID": "fr/projets.html#projets-et-contrats-passés",
+    "href": "fr/projets.html#projets-et-contrats-passés",
+    "title": "Projets et collaborations",
+    "section": "Projets et contrats passés",
+    "text": "Projets et contrats passés\n\nDIGITAL-SKILLS (2018–2019) — projet d’innovation pédagogique financé par la ComUE Université Paris Lumières (AMI) ; co-porteuse.\nTournées de véhicules et opérateurs génétiques — collaboration de recherche avec InstaDeep (ICSOFT 2020).\nCalibration évolutionnaire de modèles d’options (2002–2004) — collaboration de recherche avec le Crédit Commercial de France (groupe HSBC), avec R. Cont ; prix de l’Institut Europlace de Finance.\nRéseau européen INGENET (Networked Industrial Design and Control Applications using Genetic Algorithms and Evolution Strategies, 1998–2000) — représentante du CMAP, École polytechnique.",
+    "crumbs": [
+      "FR",
+      "Projets et collaborations"
+    ]
+  },
+  {
+    "objectID": "fr/projets.html#collaborations",
+    "href": "fr/projets.html#collaborations",
+    "title": "Projets et collaborations",
+    "section": "Collaborations",
+    "text": "Collaborations\n\nAcadémiques : LAMSADE, Dauphine–PSL (M. Rukoz, T. Cazenave) ; LIPAH, Université de Tunis El Manar (A. Borgi) ; laboratoire RISC, ENIT (S. Belghith, W. Mefteh) ; EconomiX, Université Paris Nanterre (M. Baudry) ; MODESFI, Université de Sfax (F. Abid).\nIndustrielles : AAAdata, InstaDeep, CCF–HSBC.",
+    "crumbs": [
+      "FR",
+      "Projets et collaborations"
+    ]
+  },
+  {
+    "objectID": "fr/enseignement.html",
+    "href": "fr/enseignement.html",
+    "title": "Enseignement et responsabilités",
+    "section": "",
+    "text": "Plus de 25 ans d’enseignement de la licence au doctorat, en formation initiale et en apprentissage, auprès de publics informaticiens et non informaticiens.",
+    "crumbs": [
+      "FR",
+      "Enseignement et responsabilités"
+    ]
+  },
+  {
+    "objectID": "fr/enseignement.html#enseignements-doctoraux-école-doctorale-de-dauphinepsl",
+    "href": "fr/enseignement.html#enseignements-doctoraux-école-doctorale-de-dauphinepsl",
+    "title": "Enseignement et responsabilités",
+    "section": "Enseignements doctoraux (école doctorale de Dauphine–PSL)",
+    "text": "Enseignements doctoraux (école doctorale de Dauphine–PSL)\n\nEvolutionary Machine Learning (18 h) : programmation génétique pour la régression symbolique et la classification interprétable, clustering évolutionnaire et détection de communautés, passage à l’échelle, apprentissage d’ensemble évolutionnaire, sélection et construction d’attributs, optimisation des hyperparamètres, neuro-évolution.\nEvolutionary Algorithms for Optimization and Machine Learning (18 h, 2019).",
+    "crumbs": [
+      "FR",
+      "Enseignement et responsabilités"
+    ]
+  },
+  {
+    "objectID": "fr/enseignement.html#enseignements-actuels-université-paris-nanterre",
+    "href": "fr/enseignement.html#enseignements-actuels-université-paris-nanterre",
+    "title": "Enseignement et responsabilités",
+    "section": "Enseignements actuels (Université Paris Nanterre)",
+    "text": "Enseignements actuels (Université Paris Nanterre)\n\nApprentissage automatique (M2 MIAGE, M2 D3S) : régression, classification, clustering, apprentissage d’ensemble, échantillonnage, sélection de modèles.\nBases de données et NoSQL (L2 à M1) : modèle relationnel, SQL avancé, optimisation de requêtes, MongoDB, Neo4j, Cassandra.\nPython pour l’analyse de données (M1–M2 économie) : NumPy, Pandas, visualisation.\n\nÉgalement : Advanced Machine Learning II (en anglais, ESILV, 2024–2025) ; Bases de données avancées (M2 IASD, Dauphine–PSL, 2023–2026).",
+    "crumbs": [
+      "FR",
+      "Enseignement et responsabilités"
+    ]
+  },
+  {
+    "objectID": "fr/enseignement.html#responsabilités",
+    "href": "fr/enseignement.html#responsabilités",
+    "title": "Enseignement et responsabilités",
+    "section": "Responsabilités",
+    "text": "Responsabilités\n\nCo-responsable du master IES–D3S (Data Science for Social Sciences), Université Paris Nanterre (depuis 2022).\nMembre de la commission consultative de discipline (section 27), Université Paris Nanterre (depuis 2017).\nVice-présidente (2024) et membre (2013, 2021) de comités de sélection.\nCorrespondante établissement du cours Compétences numériques (plus de 2 000 étudiants par semestre, 2015–2020).\nAncienne directrice du département Informatique appliquée, ESTI Tunis (2004–2008).",
+    "crumbs": [
+      "FR",
+      "Enseignement et responsabilités"
+    ]
+  },
+  {
+    "objectID": "fr/enseignement.html#communauté-scientifique",
+    "href": "fr/enseignement.html#communauté-scientifique",
+    "title": "Enseignement et responsabilités",
+    "section": "Communauté scientifique",
+    "text": "Communauté scientifique\n\nComités de programme : ICIKS (2021, 2023, 2025), Artificial Evolution 2017, PPSN 2002 et 2004.\nRelectrice pour : Applied Intelligence (Springer, 7 relectures depuis 2021), SoftwareX (Elsevier, 2026), Expert Systems with Applications (Elsevier, depuis 2020), Journal of Multi-Criteria Decision Analysis (Wiley, depuis 2024) ; auparavant Evolutionary Computation (MIT Press) et Quantitative Finance. Relectures vérifiées : ORCID.\nOrganisation : coordinatrice d’axe et présidente de séance, IEEE AIDIST 2026 (Gammarth, Tunisie, 2026) ; track chair, ICIKS 2023.\nComité scientifique du consortium de recherche BleuAct — Le bleu en action : pour une production halio-alimentaire éco-innovante et durable (CDR2024ES01, Tunisie), depuis 2025.\nMédiation scientifique : programme 1 scientifique – 1 classe : Chiche ! (depuis 2022).",
+    "crumbs": [
+      "FR",
+      "Enseignement et responsabilités"
+    ]
+  },
+  {
+    "objectID": "fr/enseignement.html#conférences-invitées-et-tutoriels-sélection",
+    "href": "fr/enseignement.html#conférences-invitées-et-tutoriels-sélection",
+    "title": "Enseignement et responsabilités",
+    "section": "Conférences invitées et tutoriels (sélection)",
+    "text": "Conférences invitées et tutoriels (sélection)\n\nDarwin dans la boucle — LLM et évolution : trente ans de co-évolution entre apprentissage et algorithmes évolutionnaires — conférencière invitée, 2e Symposium Doctoral Francophone en Intelligence Artificielle (SDFIA 2026), ESIEA, 26 novembre 2026.\nAdvanced Machine Learning: Ensemble, Active and Evolutionary Learning — laboratoire RISC, ENIT, Tunis, 2023.\nTrends to Scale Machine Learning Algorithms for Big Data Analytics — CUPS 2023, Tunis ; école thématique Microservices and Big Data Management, Nanterre, 2023.\nGenetic Programming as an Advanced Machine Learning Technique for Big Data Mining — Nanterre, 2019.",
+    "crumbs": [
+      "FR",
+      "Enseignement et responsabilités"
+    ]
+  },
+  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching & service",
@@ -624,83 +701,6 @@
     "crumbs": [
       "EN",
       "Teaching & service"
-    ]
-  },
-  {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum vitae",
-    "section": "",
-    "text": "Download the CV (PDF)",
-    "crumbs": [
-      "EN",
-      "Curriculum vitae"
-    ]
-  },
-  {
-    "objectID": "cv.html#positions",
-    "href": "cv.html#positions",
-    "title": "Curriculum vitae",
-    "section": "Positions",
-    "text": "Positions\n\nSince 2003 — Associate Professor (Maîtresse de conférences), Université Paris Nanterre; hors classe since 2024.\nSince 2014 — Associate researcher, LAMSADE (UMR CNRS 7243), Université Paris Dauphine–PSL.\n2004–2010 — Associate Professor, ESTI (now ENICarthage), Tunis.\n2002–2004 — Postdoctoral researcher, then research consultant, Crédit Commercial de France (HSBC group), Paris.\n2000–2002 — Teaching and research assistant (ATER), IUT de Villetaneuse, Université Paris 13.",
-    "crumbs": [
-      "EN",
-      "Curriculum vitae"
-    ]
-  },
-  {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
-    "title": "Curriculum vitae",
-    "section": "Education",
-    "text": "Education\n\n2024 — Habilitation (HDR) in computer science, Université Paris Dauphine–PSL. Evolutionary Algorithms as Advanced Machine Learning Techniques — Applications and Scaling for Large Data Sets. tel-05787780\n2001 — PhD in computer science, École polytechnique (CMAP), advisor: Marc Schoenauer. Evolutionary algorithms: constraint handling and real-world application. tel-03086421\n1997 — DEA (MSc), Université Paris 7 and INSTN (CEA Saclay).",
-    "crumbs": [
-      "EN",
-      "Curriculum vitae"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Sana Ben Hamida",
-    "section": "",
-    "text": "Université Paris Nanterre — UFR SEGMI, Department of Mathematics and Computer Science\nLAMSADE (UMR CNRS 7243), Université Paris Dauphine–PSL — associate researcher",
-    "crumbs": [
-      "EN",
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#about",
-    "href": "index.html#about",
-    "title": "Sana Ben Hamida",
-    "section": "About",
-    "text": "About\nMy research lies at the interface of evolutionary computation and machine learning. I develop evolutionary learning methods — genetic programming, active and adaptive sampling, ensemble and hybrid approaches — that scale to large, high-dimensional and imbalanced data. Since 2022, this work has focused on bioinformatics, environment and health: predicting the ecological quality of marine environments from environmental DNA and microbiome data, predicting inflammatory bowel diseases, with particular attention to the explainability of models.\nI received my PhD from École polytechnique (2001, advisor: Marc Schoenauer) and my habilitation (HDR) from Université Paris Dauphine–PSL (2024, tel-05787780). I have more than 25 years of experience in higher education, from bachelor to doctoral level.\n\n\n6PhD theses co-supervised (4 defended)\n\n\n43peer-reviewed publications (journals, book chapters, international conferences)\n\n\n1reference book (ISTE–Wiley, 2017)\n\n\n13papers in CORE A/B conferences\n\n\n2best paper awards (ICIKS 2023, KES 2018)\n\n\n5PhD juries (4 as reviewer)",
-    "crumbs": [
-      "EN",
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#news",
-    "href": "index.html#news",
-    "title": "Sana Ben Hamida",
-    "section": "News",
-    "text": "News\n\nNovember 2026 — Invited speaker at the 2nd French-speaking Doctoral Symposium on AI (SDFIA 2026, ESIEA): Darwin in the loop — LLMs and evolution: thirty years of co-evolution between learning and evolutionary algorithms.\nOctober 2026 — Coordination of the track AI as a lever for ecological resilience, IEEE AIDIST 2026 international conference, Gammarth, Tunisia, 29–31 October 2026; chair of session 1.\nJuly 2026 — Paper on eDNA-based ecological quality assessment accepted in Transactions on Large-Scale Data- and Knowledge-Centered Systems (Springer LNCS, special issue on data-centric AI).\nApril 2026 — Houria Braikia defended her PhD on multi-paradigm machine learning for marine ecological quality (defence page).\n2026 — Our preprint Explainable AI for marine ecological quality prediction (hal-05046103) was recommended by Peer Community In Genomics.\nJanuary 2026 — Start of the PhD of Soumaya Sabbehi on multimodal machine learning and knowledge graphs for Crohn’s disease (École Polytechnique de Tunisie; cotutelle with Dauphine–PSL being established).",
-    "crumbs": [
-      "EN",
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "Sana Ben Hamida",
-    "section": "Contact",
-    "text": "Contact\nsbenhami [at] parisnanterre.fr",
-    "crumbs": [
-      "EN",
-      "Home"
     ]
   }
 ]
