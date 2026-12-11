@@ -33,4 +33,4 @@ title: "Supervision"
 
 - **Reviewer (rapporteure):** Sorbonne Université – LIP6 (2024, 2026), Université Paris 8 (2026), Université Paris-Est Créteil (2025).
 - **Examiner:** Université Savoie Mont Blanc (2024).
-- **Thesis monitoring committees (CSI):** first-year PhD students of LAMSADE (since 2024), Université Paris 8, Université Savoie Mont Blanc.
+- **Thesis monitoring committees (CSI):** first-year PhD students of LAMSADE (since 2024); V. Bastidas Schade, joint PhD at MODAL'X, Université Paris Nanterre (*model selection for spatial regression with cross-validation adapted to dependent data*); Université Paris 8; Université Savoie Mont Blanc.

@@ -34,4 +34,4 @@ lang: fr
 
 - **Rapporteure :** Sorbonne Université – LIP6 (2024, 2026), Université Paris 8 (2026), Université Paris-Est Créteil (2025).
 - **Examinatrice :** Université Savoie Mont Blanc (2024).
-- **Comités de suivi individuel (CSI) :** doctorants de première année du LAMSADE (depuis 2024), Université Paris 8, Université Savoie Mont Blanc.
+- **Comités de suivi individuel (CSI) :** doctorants de première année du LAMSADE (depuis 2024) ; V. Bastidas Schade, thèse en cotutelle au MODAL'X, Université Paris Nanterre (*sélection de modèle pour la régression spatiale avec validation croisée adaptée aux données dépendantes*) ; Université Paris 8 ; Université Savoie Mont Blanc.
