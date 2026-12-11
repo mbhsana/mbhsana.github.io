@@ -1,6 +1,8 @@
 ---
 title: "Sana Ben Hamida"
 subtitle: "Maîtresse de conférences hors classe en informatique, HDR"
+pagetitle: "Sana Ben Hamida — Apprentissage évolutionnaire, Université Paris Nanterre & LAMSADE"
+description: "Sana Ben Hamida, maîtresse de conférences HDR en informatique à l'Université Paris Nanterre et au LAMSADE (Dauphine–PSL). Recherche : apprentissage évolutionnaire, programmation génétique, apprentissage automatique pour la biodiversité marine (ADN environnemental) et la santé (microbiote, MICI)."
 lang: fr
 ---
 

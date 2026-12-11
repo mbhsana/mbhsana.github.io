@@ -1,6 +1,8 @@
 ---
 title: "Sana Ben Hamida"
 subtitle: "Associate Professor (Maîtresse de conférences hors classe) in Computer Science, HDR"
+pagetitle: "Sana Ben Hamida — Evolutionary Machine Learning, Université Paris Nanterre & LAMSADE"
+description: "Sana Ben Hamida, Associate Professor (HDR) in Computer Science at Université Paris Nanterre and LAMSADE (Dauphine–PSL). Research: evolutionary machine learning, genetic programming, machine learning for marine biodiversity (eDNA) and health (gut microbiome, IBD)."
 ---
 
 ![](files/photo.jpg){.profile-photo width=150 fig-alt="Sana Ben Hamida"}

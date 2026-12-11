@@ -6,7 +6,10 @@ project:
 website:
   title: "Sana Ben Hamida"
   site-url: "https://mbhsana.github.io"
-  description: "Evolutionary machine learning, scalable genetic programming, ML for marine biodiversity and health."
+  description: "Sana Ben Hamida, Associate Professor (HDR) in Computer Science, Université Paris Nanterre and LAMSADE: evolutionary machine learning, genetic programming, machine learning for marine biodiversity (eDNA) and health (microbiome)."
+  image: files/photo.jpg
+  open-graph: true
+  twitter-card: true
   page-footer:
     left: "© Sana Ben Hamida · Université Paris Nanterre & LAMSADE"
     right: "Last update / Mise à jour : 2026-12"
