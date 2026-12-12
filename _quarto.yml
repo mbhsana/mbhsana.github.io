@@ -56,5 +56,6 @@ format:
     theme: cosmo
     css: styles.css
     include-after-body: analytics.html
+    include-in-header: google-verification.html
     toc: false
     lang: en
